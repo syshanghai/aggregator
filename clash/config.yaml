@@ -3,34 +3,58 @@ log-level: silent
 mixed-port: 7890
 mode: Rule
 proxies:
-- encryption: none
-  liveness: true
-  name: VLESS-163.172.213.174 80
-  network: ws
-  port: 80
-  server: 163.172.213.174
-  sub: ''
-  type: vless
-  udp: true
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
-  ws-opts:
-    path: /vless/#Farah_VPN-65
-- encryption: none
+- fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-62.93.166.168 52014
+  name: 2087-1B
   network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: "d4b7e8c1a9f2b3e5"
-  server: 62.93.166.168
-  servername: cloudflare.com
+  port: 2087
+  server: static.48.75.238.62.clients.your-server.de
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: e98aa7d6-f6f1-4fec-8580-11ddbc22c121
+- encryption: none
+  liveness: true
+  name: 80-1A
+  network: ws
+  port: 80
+  server: platform128.golnamakcert.top
+  sub: ''
+  type: vless
+  udp: true
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  ws-opts:
+    headers:
+      Host: platform128.halalkhor.info
+    path: /platform128
+- cipher: aes-256-gcm
+  liveness: true
+  name: 15.235.164.133 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.235.164.133
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-168.113.143.80 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: "165001f96060b6bd"
+  server: 168.113.143.80
+  servername: charts.larchstatic.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
 - encryption: none
   grpc-opts:
     grpc-service-name: 29f03bb27727
@@ -50,258 +74,58 @@ proxies:
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - encryption: none
   fingerprint: chrome
-  flow: xtls-rprx-vision
+  grpc-opts:
+    grpc-service-name: grpc
   liveness: true
-  name: VLESS-176.126.122.121 443
-  network: tcp
+  name: VLESS-187.52.45.236 443
+  network: grpc
   port: 443
   reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-  server: 176.126.122.121
-  servername: rss.worldoftanks.asia
+    public-key: FjY0N4j06c6zkK2Rrk3fIs3L5W48CwsYaSoiGnts-jI
+  server: 187.52.45.236
+  servername: povar.tallreed.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 81f0fdad-803e-49b2-b1ca-b22309feed8d
+  uuid: 70d8651a-3fce-4e11-8f13-912ee01c1066
 - encryption: none
-  fingerprint: safari
-  flow: xtls-rprx-vision
-  liveness: true
-  name: '27418'
-  network: tcp
-  port: 27418
-  reality-opts:
-    public-key: NK6XDLgB4fTDPA0MrAbMO1lI-abil9GMoVwonnzW5U8
-    short-id: "5c9fd647"
-  server: welovefoxy.ir
-  servername: www.sony.com.vn
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: a5ff0225-041e-4ed6-ab9f-02afa8e03119
-- encryption: none
-  liveness: true
-  name: VLESS-35.177.140.170 22223
-  network: tcp
-  port: 22223
-  server: 35.177.140.170
-  sub: ''
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
-  liveness: true
-  name: ZIBANABZ-1H
-  network: tcp
-  port: 8080
-  server: zibanabz.jonsonvip.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 2c3692a8-a2ca-4f21-95bf-91758287e4ff
-- encryption: none
-  liveness: true
-  name: VLESS-104.16.72.41 443
-  network: ws
-  port: 443
-  server: 104.16.72.41
-  servername: nbhhh.mrcool.kdns.fr
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
-  ws-opts:
-    headers:
-      Host: nbhhh.mrcool.kdns.fr
-    path: /proxyip
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-51.158.206.34 23576
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: "01"
-  server: 51.158.206.34
-  servername: fuck.rkn
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- alpn:
-  - h2
-  - http/1.1
-  encryption: none
   fingerprint: chrome
-  liveness: true
-  name: VLESS-199.232.78.143 443
-  network: xhttp
-  port: 443
-  server: 199.232.78.143
-  servername: default.ssl.fastly.net
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 854860c4-b5e8-453c-a047-90d451fe9c58
-  xhttp-opts:
-    host: hg50caebd43aec19ea.global.ssl.fastly.net
-    path: /
-- fingerprint: firefox
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-191.217.243.77 8443
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: "165001f96060b6bd"
-  server: 191.217.243.77
-  servername: charts.larchstatic.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6f86ea2-e932-1b5c-aa54-e5203d42c173
-- encryption: none
-  fingerprint: edge
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1W
+  name: SH-NEW
   network: tcp
   port: 443
   reality-opts:
-    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
-    short-id: "eb11f7630faaaf60"
-  server: ona.cryo-networks.com
-  servername: graphs.4cdn.de
+    public-key: uAoKx_ePWGe_jowwFZt7x3oZSNU3VJl9dIQmeYG22FM
+    short-id: "9a4d61e8c2f735b0"
+  server: 94.183.152.153
+  servername: www.bing.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: de09f08f-6b1c-4cd5-b34f-b23f867a4524
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
+  uuid: 0f11b72f-1af1-4f0a-b992-87a8241d9213
+- fingerprint: chrome
   liveness: true
-  name: 443-1K
+  name: VLESS-210.0.244.192 443-1A
   network: tcp
   port: 443
   reality-opts:
-    public-key: x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ
-    short-id: "386de82f0ed53b98"
-  server: love.getsrvbot.xyz
-  servername: love.getsrvbot.xyz
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8f61d1d6-8e48-45f9-a0aa-700adf99a2f9
-- encryption: none
-  liveness: true
-  name: 80-1A
-  network: ws
-  port: 80
-  server: ov-germany1.09vpn.com
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  ws-opts:
-    headers:
-      Host: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-    path: /vless/
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-150.251.113.34 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: "150a627d15154cf2"
-  server: 150.251.113.34
-  servername: www.cloudflare.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-138.199.55.246 52014
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: "d4b7e8c1a9f2b3e5"
-  server: 138.199.55.246
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+    short-id: "d9f3337cac6cfb"
+  server: 210.0.244.192
   servername: cloudflare.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: ee221c1d-fd62-4b91-992e-3ea851436eb7
 - encryption: none
-  fingerprint: chrome
+  fingerprint: firefox
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-144.31.179.240 2053
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: "cc981b746a300649"
-  server: 144.31.179.240
-  servername: www.samsung.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87438aed-8cb5-4542-95e3-42b0d7fbb8ef
-- fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1G
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  server: data6.inboxlv.app
-  servername: data6.inboxlv.app
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-51.158.206.26 23576
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: "01"
-  server: 51.158.206.26
-  servername: fuck.rkn
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: ZIBANABZ-1G
+  name: ZIBANABZ-1D
   network: tcp
   port: 3939
   reality-opts:
@@ -313,489 +137,7 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: 3c152dce-5887-486c-9f0f-693ca271f2e6
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: VLESS-89.167.80.209 443
-  network: tcp
-  port: 443
-  server: 89.167.80.209
-  servername: edge-test-01.arrowinout.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-- encryption: none
-  fingerprint: firefox
-  liveness: true
-  name: VLESS-93.183.127.54 2087
-  network: xhttp
-  port: 2087
-  reality-opts:
-    public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
-    short-id: "3258252d44113e23"
-  server: 93.183.127.54
-  servername: harbor.blog-forme.ru
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  xhttp-opts:
-    host: harbor.blog-forme.ru
-    path: /v2/sync/6e9367
-- encryption: mlkem768x25519plus.native.0rtt.vnvdJ16pdYG_NTECUC50iy6xAXTO40gx1wePMbtbChs
-  fingerprint: chrome
-  liveness: true
-  name: '35500'
-  network: tcp
-  port: 35500
-  reality-opts:
-    public-key: 6rCDsqbwWO8r_lCOt2ufZcsL3AKwiXOC-1NReFvm3Ts
-    short-id: "eee19e4536499094"
-  server: login.arakphone.ir
-  servername: aparat.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7812d068-e962-49a8-8159-6cf0c3230c2e
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1R
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
-    short-id: "d7f53772804d2cd0"
-  server: de1.0a0.uk
-  servername: www.apple.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87
-- encryption: mlkem768x25519plus.native.0rtt.zp_hTXjBLpSGwTzGZrVQrQQKiXK9kJ77Yky2EuLGyWM
-  liveness: true
-  name: '31206'
-  network: tcp
-  port: 31206
-  server: sevira.helpower.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 21aa0a89-7d20-4960-81ea-273650463b09
-- cipher: aes-256-gcm
-  liveness: true
-  name: 94.156.250.148 7001
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 94.156.250.148
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1U
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hQOYW4Z9LNM0XEJdYmtiegHQzzYPdGuUX3voq0fcOXY
-    short-id: "dba093a8"
-  server: tr4.trlnroute.xyz
-  servername: www.samsung.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 527f6910-3c0e-42e2-906a-d6a56af5e646
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-156.226.168.221 35193
-  network: tcp
-  port: 35193
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: "e8daed2d"
-  server: 156.226.168.221
-  servername: www.apple.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-- alpn:
-  - h3
-  encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: VLESS-192.71.82.2 443
-  network: ws
-  port: 443
-  server: 192.71.82.2
-  servername: kingcloud.biack.ir
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: a5c05c1e-aa68-443f-8598-09800244bd4b
-  ws-opts:
-    path: /LiL?ed
-- fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-46.243.234.75 41443
-  network: tcp
-  port: 41443
-  reality-opts:
-    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
-    short-id: "d4735e3a265e"
-  server: 46.243.234.75
-  servername: reality-local-1.concept7.ru
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4cd1091c-efa7-44ef-a24d-be4c0ec63f64
-- fingerprint: chrome
-  liveness: true
-  name: 443-1F
-  network: ws
-  port: 443
-  server: kozel.cc.cd
-  servername: kozel.cc.cd
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-  ws-opts:
-    headers:
-      Host: kozel.cc.cd
-    path: /118.151.222.66=17317fp=chrome
-- encryption: none
-  fingerprint: firefox
-  liveness: true
-  name: VLESS-144.31.171.20 443
-  network: grpc
-  port: 443
-  server: 144.31.171.20
-  servername: pl2.omgcloud.ru
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-- encryption: none
-  fingerprint: edge
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 8080-1C
-  network: tcp
-  port: 8080
-  reality-opts:
-    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
-    short-id: "eb11f7630faaaf60"
-  server: fdn1.gmax12.ir
-  servername: tgju.org
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: de09f08f-6b1c-4cd5-b34f-b23f867a4524
-- fingerprint: random
-  grpc-opts:
-    grpc-service-name: grpc-ru
-  liveness: true
-  name: 443-1P
-  network: grpc
-  port: 443
-  server: xssite.webredirect.org
-  servername: xssite.webredirect.org
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-- encryption: mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: '5856'
-  network: tcp
-  port: 5856
-  reality-opts:
-    public-key: nBD2ihLe0x5LzNWwktlZ3TizzxbY0GycKD99ttVem3c
-    short-id: "9f75b4941decb98b"
-  server: login.arakphone.ir
-  servername: play.google.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7812d068-e962-49a8-8159-6cf0c3230c2e
-- encryption: none
-  liveness: true
-  name: VLESS-5.178.109.174 14430
-  network: ws
-  port: 14430
-  server: 5.178.109.174
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  ws-opts:
-    headers:
-      Host: 5.178.109.174
-    path: /vless
-- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
-  liveness: true
-  name: ZIBANABZ-1A
-  network: tcp
-  port: 8080
-  server: zibanabz.jonsonvip.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: f71db281-a189-47f0-b6db-9909083d399d
-- encryption: none
-  liveness: true
-  name: 2087-1F
-  network: ws
-  port: 2087
-  server: game.celvixo.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 670d2c48-bf8d-4250-7034-4885a2588f4a
-  ws-opts:
-    headers:
-      Host: cp.xelzano.ir
-    path: /
-- cipher: chacha20-ietf-poly1305
-  liveness: true
-  name: 82.38.31.187 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.187
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1S
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: gtiVEz6453eFbMWumb9zwYRC_UhWq8JBL7HdU0gRcAU
-    short-id: "e5b8ba37"
-  server: tr6.trlnroute.xyz
-  servername: www.samsung.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 527f6910-3c0e-42e2-906a-d6a56af5e646
-- alpn:
-  - http/1.1
-  encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: '34543'
-  network: tcp
-  port: 34543
-  reality-opts:
-    public-key: A-WcezAbYc6GrL7gqM9Kg89OAgLBp2nxC_wrpenGlDg
-    short-id: "b7e45d3a65bfc319"
-  server: xd40ca7be9b5e.didpadaz.ir
-  servername: www.apple.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: cf5d77fa-9862-4c53-b479-22eba3adf8c6
-- liveness: true
-  name: VLESS-31.77.114.114 443
-  network: tcp
-  port: 443
-  server: 31.77.114.114
-  sub: ''
-  type: vless
-  udp: true
-  uuid: adc11f30-e4cb-4985-bf5e-f9ded69c019f
-- encryption: none
-  liveness: true
-  name: 2087-1B
-  network: ws
-  port: 2087
-  server: game.celvixo.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: d3cab822-f1d2-4e9e-5c3d-9859d756de06
-  ws-opts:
-    headers:
-      Host: cp.xelzano.ir
-    path: /
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: 443-2G
-  network: tcp
-  port: 443
-  server: fi-2.meepo1.com
-  servername: fi-2.meepo1.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: '2015'
-  network: tcp
-  port: 2015
-  reality-opts:
-    public-key: 1SUtP_zHtwsdemBIUHGRwFdY2G94kDUB_C_lNPEMr28
-    short-id: "99f79b1ad4f47fa2"
-  server: asliirmm.g44mozgh.ir
-  servername: play.google.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: ae6033bf-dc42-48fc-8913-ed011a5fb78b
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: '8443'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI
-    short-id: "10e8df4315515493"
-  server: direct.newsportal.click
-  servername: max.ru
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-51.158.206.93 23576
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: "01"
-  server: 51.158.206.93
-  servername: fuck.rkn
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1A
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: "8f3c6e2a1b5d4f09"
-  server: cloud-de01.dynv6.net
-  servername: tradingview.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-- cipher: aes-128-gcm
-  liveness: true
-  name: 173.244.56.9 443
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.9
-  sub: ''
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  liveness: true
-  name: 141.98.101.178 443
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-82.118.22.161 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: "fa3ea655619a3e78"
-  server: 82.118.22.161
-  servername: www.cloudflare.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-- encryption: none
-  liveness: true
-  name: VLESS-18.175.26.247 22224
-  network: tcp
-  port: 22224
-  server: 18.175.26.247
-  sub: ''
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1L
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Ow14D1xFfemrNalDRk74_ot4UTVleDwik9uARvXKTgs
-    short-id: "9e698aab16ed310d"
-  server: cache61.fpradius.com
-  servername: o-fr1.fpradius.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13c3abed-9b07-4331-b473-c6ca1af0a4ad
-- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
-  liveness: true
-  name: ZIBANABZ-1B
-  network: tcp
-  port: 8080
-  server: zibanabz.jonsonvip.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 7024c3e5-caae-4743-9a77-727fe558db29
+  uuid: 032c605a-7e74-4d2d-b82b-06db09ffca93
 - alpn:
   - h2
   - http/1.1
@@ -803,306 +145,16 @@ proxies:
   fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: 443-1B
+  name: 443-1M
   network: tcp
   port: 443
-  server: static.231.96.98.91.clients.your-server.de
-  servername: static.162.118.47.78.clients.your-server.de
+  server: static.222.180.233.167.clients.your-server.de
+  servername: static.62.181.109.65.clients.your-server.de
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 989e7365-cea8-4003-8d6a-70c46b1faadb
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: VLESS-85.133.200.131 12155
-  network: tcp
-  port: 12155
-  reality-opts:
-    public-key: iFTOz3izde76_7aDLvj0f04blmr4fwdYkD6eW93jSmQ
-    short-id: "09"
-  server: 85.133.200.131
-  servername: aparat.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9d94f909-1e8d-4e7a-ab5c-6287bacc7bee
-- encryption: none
-  fingerprint: android
-  liveness: true
-  name: VLESS-141.193.213.21 2083
-  network: ws
-  port: 2083
-  server: 141.193.213.21
-  servername: site.check-looks.space
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 36592d47-b9f5-4e8f-949e-45ac05472aab
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
-- liveness: true
-  name: 216.152.147.152 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.152
-  sub: ''
-  type: trojan
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  liveness: true
-  name: 82.38.31.210 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.210
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1C
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: "fd417540c0fab072"
-  server: lesson2.schoolpizorbz.xyz
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-62.210.91.10 23576
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: "01"
-  server: 62.210.91.10
-  servername: fuck.rkn
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1N
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  server: data2.inboxlv.app
-  servername: data2.inboxlv.app
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-136.148.77.240 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ
-    short-id: "a150dff4"
-  server: 136.148.77.240
-  servername: 45.kiska.lol
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: a9c9efca-446f-4802-a63a-a1f991111d4e
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-192.255.149.219 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: "96c3071ad2ae0e73"
-  server: 192.255.149.219
-  servername: www.cloudflare.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-- encryption: none
-  liveness: true
-  name: 2087-1D
-  network: ws
-  port: 2087
-  server: game.celvixo.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 9944c565-00fa-47f3-7b97-7bc1809d6edd
-  ws-opts:
-    headers:
-      Host: cp.xelzano.ir
-    path: /
-- cipher: 2022-blake3-chacha20-poly1305
-  liveness: true
-  name: 8.211.50.195 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.50.195
-  sub: ''
-  type: ss
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
-  liveness: true
-  name: 8080-1A
-  network: tcp
-  port: 8080
-  server: zibanabz.jonsonvip.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 3c152dce-5887-486c-9f0f-693ca271f2e6
-- encryption: none
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1X
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: HjstheApR8mjk3d1bseY4_B1mE1qjbgI8GbNj4sg6EE
-    short-id: "baf60f71ee0350ef"
-  server: barn-jetty.koivupiirros.net
-  servername: barn-jetty.koivupiirros.net
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 565e9888-fa9e-4c13-9fc4-cb6ae8893a9c
-- encryption: none
-  liveness: true
-  name: 80-1B
-  network: ws
-  port: 80
-  server: 3h-unitedstates1.09vpn.com
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-  ws-opts:
-    headers:
-      Host: 3h-unitedstates1.09vpn.com
-    path: /vless/
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: ZIBANABZ-1F
-  network: tcp
-  port: 3939
-  reality-opts:
-    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
-    short-id: "d9a2600fdecd7be2"
-  server: zibanabz.jonsonvip.ir
-  servername: ai.android
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
-- cipher: aes-128-gcm
-  liveness: true
-  name: 158.173.24.73 443
-  password: shadowsocks
-  port: 443
-  server: 158.173.24.73
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  liveness: true
-  name: VLESS-31.130.131.133 777
-  network: grpc
-  port: 777
-  reality-opts:
-    public-key: L_lqpUxDX1VxNVHX0En6ExWQT5o08hD_O9O0oAeae2s
-    short-id: "d640ce767f"
-  server: 31.130.131.133
-  servername: amd.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1570ac88-2463-41eb-9edd-2c6c93557933
-- cipher: aes-256-gcm
-  liveness: true
-  name: 213.176.92.148 40647
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  port: 40647
-  server: 213.176.92.148
-  sub: ''
-  type: ss
-  udp: true
-- alpn:
-  - http/1.1
-  encryption: none
-  fingerprint: edge
-  liveness: true
-  name: 443-1I
-  network: ws
-  port: 443
-  server: dl.code-academy.ir
-  servername: dl.code-academy.ir
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0e1901cc-77b0-4415-b17f-bb2cc45a9a4b
-  ws-opts:
-    headers:
-      Host: dl.code-academy.ir
-    path: /?ed=2048
-- encryption: none
-  fingerprint: firefox
-  liveness: true
-  name: VLESS-45.15.179.54 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: "0b7a02ad3ef5b4e3"
-  server: 45.15.179.54
-  servername: bdc5a0t.lt4.h1clayd.click
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- cipher: chacha20-ietf-poly1305
-  liveness: true
-  name: 82.38.31.201 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.201
-  sub: ''
-  type: ss
-  udp: true
+  uuid: d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
 - encryption: none
   fingerprint: firefox
   flow: xtls-rprx-vision
@@ -1120,44 +172,335 @@ proxies:
   type: vless
   udp: true
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- fingerprint: chrome
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
   liveness: true
-  name: '4040'
+  name: VLESS-82.202.177.182 443
   network: tcp
-  port: 4040
+  port: 443
   reality-opts:
-    public-key: AeKqcN80qHkABrpJeS9pFNbfrrr-U32nsXDcnlXcHjM
-    short-id: "7d2fc448a0663eef"
-  server: de2.fusetea.ir
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+  server: 82.202.177.182
+  servername: smart-api02.burevestnik.io
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 330d23e4-cdc4-426d-be7a-1e7e307337ad
+- cipher: aes-256-gcm
+  liveness: true
+  name: 194.87.69.12 18443
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  port: 18443
+  server: 194.87.69.12
+  sub: ''
+  type: ss
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt.zp_hTXjBLpSGwTzGZrVQrQQKiXK9kJ77Yky2EuLGyWM
+  liveness: true
+  name: '31203'
+  network: tcp
+  port: 31203
+  server: sevira.helpower.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: d832dfcb-8f92-4298-ad16-0f10002feacb
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: VLESS-38.180.206.44 48982
+  network: xhttp
+  port: 48982
+  reality-opts:
+    public-key: A1ygNS8bIvKp7ZlUnjjHX_Z2AS_e4suvSs_IkWICvGE
+  server: 38.180.206.44
+  servername: cdn3-88.yahoo.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: a80acd3a-3df5-40b5-a54a-29bb18056115
+- alpn:
+  - http/1.1
+  fingerprint: firefox
+  liveness: true
+  name: VLESS-147.93.171.8 8443
+  network: ws
+  port: 8443
+  server: 147.93.171.8
+  servername: 147-93-171-8.sslip.io
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  ws-opts:
+    headers:
+      Host: 147-93-171-8.sslip.io
+    path: /vpn-live
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-108.129.146.222 443
+  network: tcp
+  port: 443
+  server: 108.129.146.222
+  sub: ''
+  type: vless
+  udp: true
+  uuid: fad6c240-14d0-47ce-9264-21c5f18689c1
+- encryption: none
+  fingerprint: firefox
+  liveness: true
+  name: 8080-1B
+  network: tcp
+  port: 8080
+  reality-opts:
+    public-key: xEQMO_HeMI0L-9RtgcJKmvgkuJDNWtTkTJtf_jBnzw8
+  server: de3.gondorcity.ir
+  servername: metrics.iceservices.ir
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1f383496-5167-4ed8-8fa3-b61d7e1738c2
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-50.7.221.229 443
+  network: tcp
+  port: 443
+  server: 50.7.221.229
+  servername: wknuwgwh.psiswldqkbkd.bid
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 10de59bb-e960-4324-86fd-4c4ca6af7050
+- liveness: true
+  name: 151.101.56.101 443
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.101
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  sub: ''
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: ssl.fastly.com
+    path: '%40mehrosaboran'
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: ZIBANABZ-1B
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 7024c3e5-caae-4743-9a77-727fe558db29
+- encryption: none
+  fingerprint: ios
+  grpc-opts:
+    grpc-service-name: grpc-ru
+  liveness: true
+  name: VLESS-147.45.175.81 443
+  network: grpc
+  port: 443
+  server: 147.45.175.81
+  servername: xssite.webredirect.org
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+- cipher: aes-256-gcm
+  liveness: true
+  name: 51.222.12.127 445
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1B
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Ow14D1xFfemrNalDRk74_ot4UTVleDwik9uARvXKTgs
+    short-id: "9e698aab16ed310d"
+  server: cache61.fpradius.com
+  servername: o-fr1.fpradius.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13c3abed-9b07-4331-b473-c6ca1af0a4ad
+- cipher: aes-256-gcm
+  liveness: true
+  name: 51.222.141.125 445
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: ZIBANABZ-1F
+  network: tcp
+  port: 3939
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: "d9a2600fdecd7be2"
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1Q
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY
+    short-id: "e64e9f5eefbffc15"
+  server: irus.mobileemdad.top
   servername: play.google.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: ace0369b-6399-427c-bf86-4e3a1b359b57
+  uuid: f77d0085-9b57-448f-9e5e-284a153bdcf8
 - encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
+  fingerprint: unsafe
   liveness: true
-  name: VLESS-136.234.20.131 443
-  network: tcp
+  name: VLESS-104.18.153.10 443
+  network: ws
   port: 443
-  reality-opts:
-    public-key: KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4
-    short-id: "2c2219a4915ce0b8"
-  server: 136.234.20.131
-  servername: 4b7159t.ch3.nodegate.club
+  server: 104.18.153.10
+  servername: jp3.yohototo.top
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- cipher: aes-256-gcm
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
   liveness: true
-  name: 23.150.152.38 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
+  name: 443-1Y
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE
+    short-id: "9a597f16c2171bab"
+  server: tu.g-boot.ir
+  servername: www.nvidia.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd1830a3-5248-42a3-9dfd-4c8206e9ad01
+- liveness: true
+  name: VLESS-8.6.112.86 8080
+  network: ws
+  port: 8080
+  server: 8.6.112.86
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- encryption: none
+  fingerprint: qq
+  liveness: true
+  name: 443-1E
+  network: ws
+  port: 443
+  server: fr-free.fastestrelay.com
+  servername: fr-free.fastestrelay.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  ws-opts:
+    headers:
+      Host: fr-free.fastestrelay.com
+    path: /700gvl
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-103.119.15.175 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vQgrNIQTmbTIqtauDixzp2ePvd-aK_zlTctIDRPk3wQ
+    short-id: "ce90a4459f024897"
+  server: 103.119.15.175
+  servername: www.amazon.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 89be587f-0e93-4c67-822e-98ad0a56c29e
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 216.105.168.18 443
+  password: bQZl7HDxSabr1FurTYQHFU
+  port: 443
+  server: 216.105.168.18
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: VLESS-185.189.195.19 443
+  network: tcp
+  port: 443
+  server: 185.189.195.19
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
+- cipher: 2022-blake3-chacha20-poly1305
+  liveness: true
+  name: 8.220.83.236 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.220.83.236
   sub: ''
   type: ss
   udp: true
@@ -1165,206 +508,71 @@ proxies:
   fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: 443-1V
+  name: '32453'
   network: tcp
-  port: 443
+  port: 32453
   reality-opts:
-    public-key: Ago4VeJnNtWkZ8PstVkchMMdHQw5R2kplSpRVJXcaEA
-    short-id: "84238c11"
-  server: de4.delnroute.xyz
-  servername: www.samsung.com
+    public-key: EAbHDypncOIm7SY3o9c36dL9FOdldcJIm8CSlFQSsgU
+    short-id: "871c79e64aacf132"
+  server: tr.storevpn.shop
+  servername: www.cloudflare.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 527f6910-3c0e-42e2-906a-d6a56af5e646
+  uuid: d4068567-8d83-4611-8aaa-e48b91c71de1
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 185.213.23.63 990
+  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+  port: 990
+  server: 185.213.23.63
+  sub: ''
+  type: ss
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: ZIBANABZ-1A
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: f71db281-a189-47f0-b6db-9909083d399d
 - encryption: none
-  fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-201.58.178.236 443
+  name: VLESS-62.210.91.10 23576
   network: tcp
-  port: 443
+  port: 23576
   reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: "d14566fcec627162"
-  server: 201.58.178.236
-  servername: lesson1.schoolpizorbz.xyz
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: "01"
+  server: 62.210.91.10
+  servername: fuck.rkn
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- liveness: true
-  name: '31211'
-  password: cke86O6YX62dmwhw9qDSDI7n4pOeKoWA
-  port: 31211
-  server: sevira.helpower.ir
-  sni: sevira.helpower.ir
-  sub: ''
-  type: trojan
-  udp: true
-- liveness: true
-  name: VLESS-23.227.38.76 443
-  network: ws
-  port: 443
-  server: 23.227.38.76
-  servername: eeeccc.ttttlefjljl.xyz
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- encryption: none
-  fingerprint: edge
-  flow: xtls-rprx-vision
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- fingerprint: firefox
   liveness: true
-  name: VLESS-48.102.216.95 8444
-  network: tcp
-  port: 8444
-  reality-opts:
-    public-key: ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4
-    short-id: "b4c823"
-  server: 48.102.216.95
-  servername: www.samsung.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
-- encryption: none
-  fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc
-  liveness: true
-  name: VLESS-78.159.240.11 445
-  network: grpc
-  port: 445
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  server: 78.159.240.11
-  servername: passport.yandex.ru
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1Q
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: "e6"
-  server: ww3.levikogjgfdd.ir
-  servername: passport.yandex.ru
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-185.71.216.95 2093
-  network: tcp
-  port: 2093
-  reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: "8a9725533854a7e8"
-  server: 185.71.216.95
-  servername: www.apple.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
-- encryption: none
-  fingerprint: edge
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1Y
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
-    short-id: "eb11f7630faaaf60"
-  server: esg.cryo-networks.com
-  servername: graphs.4cdn.de
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: f77d0085-9b57-448f-9e5e-284a153bdcf8
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1O
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  server: data4.inboxlv.app
-  servername: data4.inboxlv.app
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-- encryption: mlkem768x25519plus.native.0rtt.BPS8DToO_z2cyUNild69oKzXXrMmKmirx5UBh8Lr9CM
-  fingerprint: chrome
-  liveness: true
-  name: '2762'
-  network: tcp
-  port: 2762
-  reality-opts:
-    public-key: 50g_scxzVvFiNSlCf9D0-uptzypONYLOPk-pjnHluSg
-    short-id: "2669bcf78c677e9b"
-  server: iran.sweetiepanel.ir
-  servername: play.google.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 772aeede-2097-4c7f-862b-28cc04ae8c1d
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-135.126.21.141 47443
-  network: tcp
-  port: 47443
-  reality-opts:
-    public-key: 2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8
-    short-id: "73c41be2"
-  server: 135.126.21.141
-  servername: tg.mech-pro.online
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 976f82d9-0e6b-40ed-9c09-cafd06c4bc98
-- encryption: mlkem768x25519plus.native.0rtt.R9j5g75DV8zcpqID3zCuG7yb1frQjYlt0UC5a_fwTRA
-  liveness: true
-  name: '1014'
+  name: VLESS-31.77.59.129 8443
   network: xhttp
-  port: 1014
-  server: 01--ir.napsternetx.ir
+  port: 8443
+  reality-opts:
+    public-key: zCxlTuK2WFm_eTgwhYWRxc1cy98oGwKyJ05tYYITY14
+    short-id: "371041494ce9e331"
+  server: 31.77.59.129
+  servername: pl-reality.raytun.xyz
   sub: ''
+  tls: true
   type: vless
   udp: true
-  uuid: d415d4a1-1126-4b2c-b28a-ffdd1f5b5453
+  uuid: ce7a74f9-5f0c-401a-85e8-609400e84919
   xhttp-opts:
-    host: skyroom.online
-    path: /assets
+    path: /rt
 - encryption: none
   fingerprint: chrome
   flow: xtls-rprx-vision
@@ -1382,50 +590,692 @@ proxies:
   type: vless
   udp: true
   uuid: 0e9f8f09-0750-4d49-ad76-715d8efc6682
+- cipher: aes-256-gcm
+  liveness: true
+  name: 151.241.19.29 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  sub: ''
+  type: ss
+  udp: true
 - encryption: none
-  fingerprint: random
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-169.40.42.163 443
+  name: VLESS-130.78.30.61 443
   network: tcp
   port: 443
   reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: "c39cc7310a"
-  server: 169.40.42.163
-  servername: yahoo.com
+    public-key: 3yIoPy1a8rdUazJ6uF1jIemqEKHjJX_mUSWA6zdu9R0
+    short-id: "8ee296ee2677db93"
+  server: 130.78.30.61
+  servername: www.odido.nl
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
+- encryption: none
+  fingerprint: firefox
+  liveness: true
+  name: VLESS-45.90.99.86 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  server: 45.90.99.86
+  servername: playza-app.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+- liveness: true
+  name: 190.93.246.83 443
+  network: ws
+  password: GanNiNiangJiBai-Gun
+  port: 443
+  server: 190.93.246.83
+  sni: ganniniang-hahaha.pages.dev
+  sub: ''
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: ganniniang-hahaha.pages.dev
+    path: /
+- encryption: none
+  liveness: true
+  name: VLESS-194.15.36.61 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  server: 194.15.36.61
+  servername: playza-app.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1P
+  network: tcp
+  port: 443
+  server: static.40.96.98.91.clients.your-server.de
+  servername: static.250.212.109.65.clients.your-server.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
 - encryption: none
   fingerprint: edge
+  flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-46.62.152.237 8009
+  name: VLESS-48.102.216.95 8444
   network: tcp
-  port: 8009
-  server: 46.62.152.237
-  servername: hy.cksurge.ir
+  port: 8444
+  reality-opts:
+    public-key: ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4
+    short-id: "b4c823"
+  server: 48.102.216.95
+  servername: www.samsung.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
+- alpn:
+  - h2
+  encryption: none
+  fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: cdnsync.v2.Transfer
+  liveness: true
+  name: VLESS-50.7.210.70 443
+  network: grpc
+  port: 443
+  server: 50.7.210.70
+  servername: zhkotvxloj.qwbinhfywema.bid
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: df90d10f-50c5-4cfd-bca2-ad8c3eb3829f
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: CS-NJW
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 032c605a-7e74-4d2d-b82b-06db09ffca93
+- encryption: mlkem768x25519plus.native.0rtt.Dj4DIFl2Sdo7d_7QMOAOwoGBKVRsD0efP0JZzhWePS0
+  liveness: true
+  name: '1920'
+  network: tcp
+  port: 1920
+  server: nsus.horanet.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: d24e38f5-1a4b-4f23-a14d-259879fe0019
+- fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-62.238.73.72 2087
+  network: tcp
+  port: 2087
+  server: 62.238.73.72
+  servername: ce1c88f78017b0ef.puoya.ir
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e98aa7d6-f6f1-000e-8580-11ddbc22c121
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1L
+  network: tcp
+  port: 443
+  server: static.18.110.98.91.clients.your-server.de
+  servername: static.88.168.107.91.clients.your-server.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: ZIBANABZ-1H
+  network: tcp
+  port: 3939
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: "d9a2600fdecd7be2"
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c152dce-5887-486c-9f0f-693ca271f2e6
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: '35100'
+  network: tcp
+  port: 35100
+  reality-opts:
+    public-key: X55pAuXu8jxuXS03vzSdf9T7QSiEilXngKvXi4_AShU
+    short-id: "bc6e2fcfa32fe6fa"
+  server: meter.femboy.click
+  servername: meter.femboy.click
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e797df1a-b109-4971-9e7d-e0ccbbc23ee4
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-196.198.111.166 8443
+  network: tcp
+  port: 8443
+  server: 196.198.111.166
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-83.243.86.215 8443
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: "3cbc3d737fb9c4af"
+  server: 83.243.86.215
+  servername: durov.sky-vault.top
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+- alpn:
+  - h2
+  - http/1.1
+  fingerprint: chrome
+  liveness: true
+  name: 2087-1C
+  network: xhttp
+  port: 2087
+  server: demsnp.welnax.ir
+  servername: demsnp.welnax.ir
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
+  xhttp-opts:
+    host: demsnp.welnax.ir
+    path: /945746c7d0
 - encryption: none
   liveness: true
-  name: 2087-1G
+  name: 2087-1D
   network: ws
   port: 2087
   server: game.celvixo.ir
   sub: ''
   type: vless
   udp: true
-  uuid: dd58dd1e-e380-4e89-a014-3467d25eddb9
+  uuid: 671e3a0a-1300-4915-578a-83fb96fb50ea
   ws-opts:
     headers:
       Host: cp.xelzano.ir
     path: /
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-136.234.20.131 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4
+    short-id: "2c2219a4915ce0b8"
+  server: 136.234.20.131
+  servername: 4b7159t.ch3.nodegate.club
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-193.202.113.122 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI
+    short-id: "ee169e93d3c277a1"
+  server: 193.202.113.122
+  servername: 170.0.0.192.in-addr.arpa
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6e7074b7-1af9-441d-9e01-2364e3eb8460
+- encryption: mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: '5856'
+  network: tcp
+  port: 5856
+  reality-opts:
+    public-key: nBD2ihLe0x5LzNWwktlZ3TizzxbY0GycKD99ttVem3c
+    short-id: "199c327616462c83"
+  server: login.arakphone.ir
+  servername: play.google.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 324e41b4-292c-4ec8-8737-d20999a97337
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: '220'
+  network: ws
+  port: 220
+  server: m8b13scks1.sodogodping.ir
+  servername: Tunde5.pasarguardspeed.ir
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7487f680-fa90-4915-b42a-643334e16968
+  ws-opts:
+    headers:
+      Host: Tunde5.pasarguardspeed.ir
+    path: /
+- fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-198.247.127.131 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI
+  server: 198.247.127.131
+  servername: addons.mozilla.org
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 59548d2d-5d7c-4328-aa81-0d5614da0c1b
+- encryption: none
+  liveness: true
+  name: VLESS-77.83.246.186 8443
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0
+    short-id: "764410aa"
+  server: 77.83.246.186
+  servername: www.wp.pl
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+  xhttp-opts:
+    host: www.wp.pl
+    path: /api/v6/media/cd1303c9/
+- encryption: none
+  fingerprint: firefox
+  liveness: true
+  name: VLESS-45.15.179.54 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: "0b7a02ad3ef5b4e3"
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-150.251.143.253 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: "6976d670818644cc"
+  server: 150.251.143.253
+  servername: 4935e4t.de25.h1clayd.click
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 57.129.113.16 8388
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
+  sub: ''
+  type: ss
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: ZIBANABZ-1G
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 3c152dce-5887-486c-9f0f-693ca271f2e6
+- encryption: none
+  fingerprint: unsafe
+  liveness: true
+  name: VLESS-45.151.183.22 443
+  network: ws
+  port: 443
+  server: 45.151.183.22
+  servername: etzgote4ubxs.ulzzygequ8es.workers.dev
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-eefd05ea62b0
+  ws-opts:
+    headers:
+      Host: etzgote4ubxs.ulzzygequ8es.workers.dev
+    path: /stream/PANEL_ZEUS/eefd05ea62b0
+- cipher: aes-256-gcm
+  liveness: true
+  name: 51.79.49.116 8882
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.79.49.116
+  sub: ''
+  type: ss
+  udp: true
+- fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-5.34.177.164 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
+    short-id: "b2efed6d157e7bb0"
+  server: 5.34.177.164
+  servername: gateway.icloud.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-38.207.178.28 20086
+  network: tcp
+  port: 20086
+  reality-opts:
+    public-key: fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04
+  server: 38.207.178.28
+  servername: www.paypal.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 82.38.31.157 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.157
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-45.131.184.173 8443
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+    short-id: "7da3ba09a037e956"
+  server: 45.131.184.173
+  servername: de8.devtalks.pro
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
+- encryption: none
+  fingerprint: edge
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1H
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: "eb11f7630faaaf60"
+  server: esg.cryo-networks.com
+  servername: graphs.4cdn.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: f77d0085-9b57-448f-9e5e-284a153bdcf8
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: ZIBANABZ-1E
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 82.38.31.219 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.219
+  sub: ''
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  encryption: none
+  fingerprint: edge
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-196.240.125.14 8443
+  network: tcp
+  port: 8443
+  server: 196.240.125.14
+  servername: api-v1-6b0d4a53.vmagnum.win
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d681bcb3-19d0-42f1-abd2-e5fbbffe5839
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: 443-1S
+  network: tcp
+  port: 443
+  server: ge.meepo1.com
+  servername: ge.meepo1.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-196.198.111.173 8443
+  network: tcp
+  port: 8443
+  server: 196.198.111.173
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-50.7.122.245 443
+  network: tcp
+  port: 443
+  server: 50.7.122.245
+  servername: rrwutrnn.ygqldoczpowt.bid
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: df58251a-2c27-417d-9727-b7bf63ce50c4
+- encryption: mlkem768x25519plus.native.0rtt.4pJiaaGtQpAEunY3_wOkxYpXaofMH5QlkTWY63dylJy8jRWSExzIe0EYQaMsxgdtO4J-9iWDFBSfuscjehG-CQM1q5OsXfAYQIpmfwg9JBaO9dFh0tK3CYJixnYeSFoolGW7UyZfjvZWzoWbw7IVv4hRJwG8aWAtI3GGOmE5oLTGEosi6Gu1kJd9E0d5U9YxhwlroaUrvUWuVFNdhvhyioYwfQtlKWyPu3JrefF5hEGlHgGe1CaRYnZy1gQtTUiJgHNU0IJvgnLOcdKKm5FgnjtCOsgBcVkAQtRj3iwIHYZp6OymcejOUFgXDvvIV4IfWCAl7pmPuyoWoimU_BLNQepBn9vJvAsrbNfGCBg2-3BWk5FewEZ7ZwxVkzuBcXEkbYS2f_zKhnRIjyo5pHIeX9wqbMzHgaB8MHDOcuWYwOQE_9WKSdWHyNYsTTwXUAqdRjeHPBAJbTUzWkgMs_kHrYjOBXOWKTWR-8RPnLUjwpVIwWMpRymLU_ISIFDG4-tDLoIbjFkWEbyPsSg4AtFShXKszQNRu4YaTaGIraHORikiNZIijYqmJYFXgiyj9ApLJoRPM1pO3pIJBuADm1UUJnIXSLkHhrBPNwmR0iihgmvH8JmaF2YJZkHBSDZAKdUVK4GO4fALdsZQKBKEhSpUidglbUBf7xpONCtYdAx80sJ284Mv5sks8JrHynK4KNhWXyBXc9yd_XtK5HDJrhFYiOxtlNDH75sVBhUaSHQdBqxE2UEDcFFNnkVkmnMeekotNpuLB5koVAFHlKsaizbF2FluCYadLXpriyyPUYqUQwJLGXxgS9m9SNwMWIS4tuq9IJpxcYKuigSHmNw-hogD7DZof-oJ4eye4VTOqdUgKzgYpyMngxVtfshSUCevP2dsfyXDCJRgtWlhlIWsZ_i98vx5p5qCc8eydNQ254nFZmxaFRmjqPFiqKWqbjeOcYNbHJw5-gQMyhwCoGyhAVAk3MyVVjECpKVzZzwYQdOjBIs8VbbKkMuwHmOXJJQnA7uaJLe0gYDBYGmWo2MYlju-HwVBZIkNVkZSsGxeFNCI54kCWqhl7BWgS9cG1yKxk4HLhns2b1aVcNJ-Its3XTxsVMo03OEmjasqSXNX9xbDg6HBSvifoEUwhiJPF9J-lGYwrFUXKuSobGdvd3NNjvqQYNMOk7dwEWMTA3S-HGfI2CSI5TkbVWZVLNbKVkMCMbqVIBbBFEpEKwEEKUxyQ-HJvCW5-Ul_50ekQeSiYDJpC_yrZjaKT9Uz9-tGQmGNTaaNswkgxdCJ6NbASdd945oYNoqnrpmEz5JArUJoFYxaUeYG1Mlm-2g93VmO3VwdqCqsu2tY_GGFMYDC7xEK_BkWtBARelWI1AmhcKLJABKGJrYOtERe6YkSZqdvTNqP8wgDBiEPvEJaJ3SW-vOmxCtf3GCRNfNHgKYSqRJcWJIw8dtGWMKZn-iUOKTN1-QqTRWaTiNMIpcOUoiP4JM-J_e9uMQPSnuRxNmsPpaJwbgDgIktQmZUAiWS6JLJ9dCsu2GuAjhMR877G7JAqSG4xQUAz3VlVbfaS5Qkjg2b1wF9lzU
+  liveness: true
+  name: '1370'
+  network: tcp
+  port: 1370
+  server: server1.sub-rock.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: f7181b33-49aa-a196-c91e-a2723c5931fd
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-62.93.166.168 52014
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: "d4b7e8c1a9f2b3e5"
+  server: 62.93.166.168
+  servername: cloudflare.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1I
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: data3.inboxlv.app
+  servername: data3.inboxlv.app
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- encryption: none
+  liveness: true
+  name: VLESS-31.77.9.90 443
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
+    short-id: "d115b28714b7f1c6"
+  server: 31.77.9.90
+  servername: lesson134.schoolpizorbz.xyz
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  xhttp-opts:
+    path: /01bd7d73e1
+- liveness: true
+  name: VLESS-95.128.71.79 14430
+  network: ws
+  port: 14430
+  server: 95.128.71.79
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  ws-opts:
+    headers:
+      Host: 95.128.71.79
+    path: /vless
+- fingerprint: chrome
+  liveness: true
+  name: VLESS-210.0.244.192 443-1B
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+    short-id: "d9f3337cac6cfb"
+  server: 210.0.244.192
+  servername: cloudflare.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
 - encryption: none
   fingerprint: firefox
   flow: xtls-rprx-vision
@@ -1443,54 +1293,11 @@ proxies:
   type: vless
   udp: true
   uuid: f71db281-a189-47f0-b6db-9909083d399d
-- cipher: aes-256-gcm
-  liveness: true
-  name: 185.164.175.81 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.164.175.81
-  sub: ''
-  type: ss
-  udp: true
-- alpn:
-  - http/1.1
-  encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: 443-2E
-  network: tcp
-  port: 443
-  server: gr-5.meepo1.com
-  servername: gr-5.meepo1.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
-- cipher: chacha20-ietf-poly1305
-  liveness: true
-  name: 82.38.31.220 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.220
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  liveness: true
-  name: VLESS-111.235.151.23 1820
-  network: tcp
-  port: 1820
-  server: 111.235.151.23
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 2346c67d-698a-1830-8cc4-8b1aa4beefc9
 - encryption: none
   fingerprint: firefox
   flow: xtls-rprx-vision
   liveness: true
-  name: 443-1M
+  name: 443-1C
   network: tcp
   port: 443
   reality-opts:
@@ -1502,6 +1309,767 @@ proxies:
   type: vless
   udp: true
   uuid: 008b075f-7e6a-4671-ba93-37a6659d4be3
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 8080-1A
+  network: tcp
+  port: 8080
+  reality-opts:
+    public-key: VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis
+    short-id: "9aedd2b94769"
+  server: anon.celmexa.ir
+  servername: graphs.4cdn.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5af36049-9035-e0ff-2068-fe92987e5b17
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: 8443-1A
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ
+    short-id: "39b301abbc615e74"
+  server: dl.tak1.uploadeliasiran01.ir
+  servername: www.aparat.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d1d55444-fdaa-4f9b-a731-ad552b0a3d56
+- alpn:
+  - http/1.1
+  fingerprint: chrome
+  liveness: true
+  name: VLESS-108.158.198.2 443
+  network: ws
+  port: 443
+  server: 108.158.198.2
+  servername: dkfsoyk9ju2as.cloudfront.net
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  ws-opts:
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
+    path: /
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-144.31.179.240 2053
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: "cc981b746a300649"
+  server: 144.31.179.240
+  servername: www.samsung.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 87438aed-8cb5-4542-95e3-42b0d7fbb8ef
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: '35591'
+  network: tcp
+  port: 35591
+  reality-opts:
+    public-key: F7mvBNloFGXZ0-wXflHOw1oWE5BCXx9Ogqxs1Dmneko
+    short-id: "2bc7a805ad91b932"
+  server: meter.femboy.click
+  servername: meter.femboy.click
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: e797df1a-b109-4971-9e7d-e0ccbbc23ee4
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 47.131.229.91 8443
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 47.131.229.91
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1A
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ
+    short-id: "386de82f0ed53b98"
+  server: love.getsrvbot.xyz
+  servername: love.getsrvbot.xyz
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8f61d1d6-8e48-45f9-a0aa-700adf99a2f9
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-79.182.39.180 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
+    short-id: "d5f229ca5b84385c"
+  server: 79.182.39.180
+  servername: cdn-us.floweb.club
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-165.231.157.164 8443
+  network: tcp
+  port: 8443
+  server: 165.231.157.164
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: 443-1T
+  network: tcp
+  port: 443
+  server: ns2.irts.lol
+  servername: ns2.irts.lol
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
+- encryption: none
+  fingerprint: edge
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1F
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: "eb11f7630faaaf60"
+  server: ona.cryo-networks.com
+  servername: graphs.4cdn.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: de09f08f-6b1c-4cd5-b34f-b23f867a4524
+- alpn:
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: VLESS-172.66.137.208 2053
+  network: ws
+  port: 2053
+  server: 172.66.137.208
+  servername: lt.arayuno.ir
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: c1ba2357-ba77-4277-9254-c69b83d8b471
+  ws-opts:
+    headers:
+      Host: lt.arayuno.ir
+    path: /ws-d0321c56
+- cipher: aes-256-gcm
+  liveness: true
+  name: 15.204.233.41 8882
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 15.204.233.41
+  sub: ''
+  type: ss
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-87.242.95.254 8009
+  network: tcp
+  port: 8009
+  reality-opts:
+    public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
+    short-id: "abcd"
+  server: 87.242.95.254
+  servername: 87.242.95.254
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: c5860bb8-1c5a-4bf5-9395-3d8597275298
+- cipher: 2022-blake3-chacha20-poly1305
+  liveness: true
+  name: 8.211.56.98 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.56.98
+  sub: ''
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1D
+  network: tcp
+  port: 443
+  server: static.228.98.98.91.clients.your-server.de
+  servername: static.162.118.47.78.clients.your-server.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 93e81c90-4691-4013-85d1-1f04706f0da3
+- alpn:
+  - h2
+  fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de6.v1
+  liveness: true
+  name: 443-1K
+  network: grpc
+  port: 443
+  server: sandstone.gerqix.online
+  servername: sandstone.gerqix.online
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-51.158.206.20 23576
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: "01"
+  server: 51.158.206.20
+  servername: fuck.rkn
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- alpn:
+  - h2
+  encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-196.240.125.227 8443
+  network: tcp
+  port: 8443
+  server: 196.240.125.227
+  servername: api-v1-6b10251e.vmagnum.win
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+- liveness: true
+  name: 216.152.147.74 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.74
+  sub: ''
+  type: trojan
+  udp: true
+- encryption: none
+  liveness: true
+  name: 2087-1F
+  network: ws
+  port: 2087
+  server: game.celvixo.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: ad7ff2a8-0638-45c1-bd78-c7e3014ac93d
+  ws-opts:
+    headers:
+      Host: cp.xelzano.ir
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: ZIBANABZ-1I
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 2c3692a8-a2ca-4f21-95bf-91758287e4ff
+- cipher: chacha20-ietf-poly1305
+  liveness: true
+  name: 198.98.53.130 443
+  password: eDfN7SODQceIOmIAbtJJtK
+  port: 443
+  server: 198.98.53.130
+  sub: ''
+  type: ss
+  udp: true
+- fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-165.231.157.178 8443
+  network: tcp
+  port: 8443
+  server: 165.231.157.178
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: ZIBANABZ-1L
+  network: tcp
+  port: 3939
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: "d9a2600fdecd7be2"
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e598b8-014a-4232-952b-3ac6d00da498
+- encryption: mlkem768x25519plus.native.0rtt.6jKtF3ePh_tmoO6rNa2H5PfYMoqAF_ypK4uHMEbZzxY
+  liveness: true
+  name: VLESS-188.132.174.62 443
+  network: ws
+  port: 443
+  server: 188.132.174.62
+  sub: ''
+  type: vless
+  udp: true
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  ws-opts:
+    headers:
+      Host: 188.132.174.62
+    path: /
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1N
+  network: tcp
+  port: 443
+  server: static.51.191.233.167.clients.your-server.de
+  servername: static.24.184.109.65.clients.your-server.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-47.251.25.74 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
+  server: 47.251.25.74
+  servername: www.amazon.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 18805ff3-b420-45de-af18-93be14024ae8
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: ZIBANABZ-1J
+  network: tcp
+  port: 3939
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: "d9a2600fdecd7be2"
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c3692a8-a2ca-4f21-95bf-91758287e4ff
+- alpn:
+  - h2
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1O
+  network: tcp
+  port: 443
+  server: static.167.181.233.167.clients.your-server.de
+  servername: static.198.176.109.65.clients.your-server.de
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6bcf81e-a0d7-4fea-902f-b7df31ef6cb2
+- fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-153.52.143.252 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zRVSRinqebogFvlL5GWcaYfLlKGueXknigEI-f-tKAI
+    short-id: "d82c4b67f9a13e5c"
+  server: 153.52.143.252
+  servername: express.mult-fandom.ru
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: ea57e8cd-6a5c-4cf5-a069-6e9346322c59
+- encryption: none
+  liveness: true
+  name: VLESS-52.47.206.153 22223
+  network: tcp
+  port: 22223
+  server: 52.47.206.153
+  sub: ''
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- liveness: true
+  name: VLESS-150.95.109.109 2086
+  network: tcp
+  port: 2086
+  server: 150.95.109.109
+  sub: ''
+  type: vless
+  udp: true
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1G
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: HjstheApR8mjk3d1bseY4_B1mE1qjbgI8GbNj4sg6EE
+    short-id: "baf60f71ee0350ef"
+  server: barn-jetty.koivupiirros.net
+  servername: barn-jetty.koivupiirros.net
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 565e9888-fa9e-4c13-9fc4-cb6ae8893a9c
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-138.199.55.246 52014
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: "d4b7e8c1a9f2b3e5"
+  server: 138.199.55.246
+  servername: cloudflare.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 443-1R
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
+    short-id: "070a23aed243"
+  server: ir4.mobileemdad.top
+  servername: play.google.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: de09f08f-6b1c-4cd5-b34f-b23f867a4524
+- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
+  liveness: true
+  name: ZIBANABZ-1K
+  network: tcp
+  port: 8080
+  server: zibanabz.jonsonvip.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 92e598b8-014a-4232-952b-3ac6d00da498
+- alpn:
+  - http/1.1
+  fingerprint: edge
+  liveness: true
+  name: VLESS-5.23.53.44 443
+  network: ws
+  port: 443
+  server: 5.23.53.44
+  servername: baza221.wba-pn.ru
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  ws-opts:
+    path: /
+- encryption: none
+  fingerprint: safari
+  liveness: true
+  name: '12190'
+  network: tcp
+  port: 12190
+  reality-opts:
+    public-key: 33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM
+    short-id: "3e5cba1bd6eb6221"
+  server: tpii.sublinkplas.ir
+  servername: delivery.mp.microsoft.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47921e53-9a38-4e2e-8a39-08b38512eff4
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-193.168.200.67 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ba3xYhPfXzT1HOHrbCka-pGaBIJGDouCg1MbdlRzklE
+    short-id: "5a7c3dab8d267f"
+  server: 193.168.200.67
+  servername: yunohost.org
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
+- alpn:
+  - h2
+  encryption: none
+  fingerprint: safari
+  flow: xtls-rprx-vision
+  liveness: true
+  name: 8443-1B
+  network: tcp
+  port: 8443
+  server: one.alpheratzz.org
+  servername: api-6b04608f.adhil.uk
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-150.251.113.34 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
+    short-id: "150a627d15154cf2"
+  server: 150.251.113.34
+  servername: www.cloudflare.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+- encryption: none
+  liveness: true
+  name: 2087-1E
+  network: ws
+  port: 2087
+  server: game.celvixo.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: d509a66f-713a-4a57-bdea-a07a3a301ca9
+  ws-opts:
+    headers:
+      Host: cp.xelzano.ir
+    path: /
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: 2087-1A
+  network: xhttp
+  port: 2087
+  server: sos.zompen.ir
+  servername: sos.zompen.ir
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  xhttp-opts:
+    host: sos.zompen.ir
+    path: /BetForward
+- encryption: none
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-77.83.247.149 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: "1b430b2d"
+  server: 77.83.247.149
+  servername: www.cloudflare.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+- encryption: none
+  fingerprint: chrome
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-196.196.149.18 443
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: "6976d670818644cc"
+  server: 196.196.149.18
+  servername: 4935e4t.de25.h1clayd.click
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- liveness: true
+  name: 66.163.127.225 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 66.163.127.225
+  sni: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
+  sub: ''
+  type: trojan
+  udp: true
+- encryption: none
+  fingerprint: firefox
+  flow: xtls-rprx-vision
+  liveness: true
+  name: VLESS-45.152.64.77 20087
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: gH9zGoyk29-Evj9KNcD_YFZJSuVh7AC_gp0I44rmqEM
+  server: 45.152.64.77
+  servername: www.amazon.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01816c53-3f30-47d6-923a-1b76aaf8a133
+- encryption: mlkem768x25519plus.native.0rtt.zp_hTXjBLpSGwTzGZrVQrQQKiXK9kJ77Yky2EuLGyWM
+  liveness: true
+  name: '31205'
+  network: tcp
+  port: 31205
+  server: sevira.helpower.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: c9502a43-d870-459d-aea3-3f245f06157f
+- fingerprint: firefox
+  liveness: true
+  name: VLESS-72.57.78.170 443
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
+    short-id: "fced7dc1d1f38b1e"
+  server: 72.57.78.170
+  servername: www.samsung.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+  xhttp-opts:
+    path: /_next/static/chunks/fca6e13b84a56e74-47a74c7d.js
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: VLESS-85.133.200.131 12155
+  network: tcp
+  port: 12155
+  reality-opts:
+    public-key: iFTOz3izde76_7aDLvj0f04blmr4fwdYkD6eW93jSmQ
+    short-id: "09"
+  server: 85.133.200.131
+  servername: aparat.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9d94f909-1e8d-4e7a-ab5c-6287bacc7bee
+- encryption: none
+  liveness: true
+  name: 80-1B
+  network: ws
+  port: 80
+  server: gery.dimoby.ir
+  sub: ''
+  type: vless
+  udp: true
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  ws-opts:
+    path: /WEbSOCKLET
 - encryption: none
   fingerprint: chrome
   flow: xtls-rprx-vision
@@ -1523,198 +2091,6 @@ proxies:
   fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-89.124.94.227 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  server: 89.124.94.227
-  servername: data2.inboxlv.app
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-- encryption: mlkem768x25519plus.native.0rtt.4pJiaaGtQpAEunY3_wOkxYpXaofMH5QlkTWY63dylJy8jRWSExzIe0EYQaMsxgdtO4J-9iWDFBSfuscjehG-CQM1q5OsXfAYQIpmfwg9JBaO9dFh0tK3CYJixnYeSFoolGW7UyZfjvZWzoWbw7IVv4hRJwG8aWAtI3GGOmE5oLTGEosi6Gu1kJd9E0d5U9YxhwlroaUrvUWuVFNdhvhyioYwfQtlKWyPu3JrefF5hEGlHgGe1CaRYnZy1gQtTUiJgHNU0IJvgnLOcdKKm5FgnjtCOsgBcVkAQtRj3iwIHYZp6OymcejOUFgXDvvIV4IfWCAl7pmPuyoWoimU_BLNQepBn9vJvAsrbNfGCBg2-3BWk5FewEZ7ZwxVkzuBcXEkbYS2f_zKhnRIjyo5pHIeX9wqbMzHgaB8MHDOcuWYwOQE_9WKSdWHyNYsTTwXUAqdRjeHPBAJbTUzWkgMs_kHrYjOBXOWKTWR-8RPnLUjwpVIwWMpRymLU_ISIFDG4-tDLoIbjFkWEbyPsSg4AtFShXKszQNRu4YaTaGIraHORikiNZIijYqmJYFXgiyj9ApLJoRPM1pO3pIJBuADm1UUJnIXSLkHhrBPNwmR0iihgmvH8JmaF2YJZkHBSDZAKdUVK4GO4fALdsZQKBKEhSpUidglbUBf7xpONCtYdAx80sJ284Mv5sks8JrHynK4KNhWXyBXc9yd_XtK5HDJrhFYiOxtlNDH75sVBhUaSHQdBqxE2UEDcFFNnkVkmnMeekotNpuLB5koVAFHlKsaizbF2FluCYadLXpriyyPUYqUQwJLGXxgS9m9SNwMWIS4tuq9IJpxcYKuigSHmNw-hogD7DZof-oJ4eye4VTOqdUgKzgYpyMngxVtfshSUCevP2dsfyXDCJRgtWlhlIWsZ_i98vx5p5qCc8eydNQ254nFZmxaFRmjqPFiqKWqbjeOcYNbHJw5-gQMyhwCoGyhAVAk3MyVVjECpKVzZzwYQdOjBIs8VbbKkMuwHmOXJJQnA7uaJLe0gYDBYGmWo2MYlju-HwVBZIkNVkZSsGxeFNCI54kCWqhl7BWgS9cG1yKxk4HLhns2b1aVcNJ-Its3XTxsVMo03OEmjasqSXNX9xbDg6HBSvifoEUwhiJPF9J-lGYwrFUXKuSobGdvd3NNjvqQYNMOk7dwEWMTA3S-HGfI2CSI5TkbVWZVLNbKVkMCMbqVIBbBFEpEKwEEKUxyQ-HJvCW5-Ul_50ekQeSiYDJpC_yrZjaKT9Uz9-tGQmGNTaaNswkgxdCJ6NbASdd945oYNoqnrpmEz5JArUJoFYxaUeYG1Mlm-2g93VmO3VwdqCqsu2tY_GGFMYDC7xEK_BkWtBARelWI1AmhcKLJABKGJrYOtERe6YkSZqdvTNqP8wgDBiEPvEJaJ3SW-vOmxCtf3GCRNfNHgKYSqRJcWJIw8dtGWMKZn-iUOKTN1-QqTRWaTiNMIpcOUoiP4JM-J_e9uMQPSnuRxNmsPpaJwbgDgIktQmZUAiWS6JLJ9dCsu2GuAjhMR877G7JAqSG4xQUAz3VlVbfaS5Qkjg2b1wF9lzU
-  liveness: true
-  name: '1370'
-  network: tcp
-  port: 1370
-  server: server1.sub-rock.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: f7181b33-49aa-a196-c91e-a2723c5931fd
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-185.71.216.177 2092
-  network: tcp
-  port: 2092
-  reality-opts:
-    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
-    short-id: "716b7eba38125f3a"
-  server: 185.71.216.177
-  servername: www.apple.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca21222b-caf1-4418-b404-345ea713daa4
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-177.3.221.248 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: "8f3c6e2a1b5d4f09"
-  server: 177.3.221.248
-  servername: tradingview.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-- encryption: none
-  liveness: true
-  name: 2087-1E
-  network: ws
-  port: 2087
-  server: game.celvixo.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 20d26087-b3db-4c49-0452-1c521bf5854b
-  ws-opts:
-    headers:
-      Host: cp.xelzano.ir
-    path: /
-- encryption: mlkem768x25519plus.native.0rtt.ThouR-JkoEDA3Xw846LGLG-0V8U6Ek048hIvptSXaVM
-  liveness: true
-  name: '759'
-  network: xhttp
-  port: 759
-  server: aut.napsternetx.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: d415d4a1-1126-4b2c-b28a-ffdd1f5b5453
-  xhttp-opts:
-    path: /
-- encryption: none
-  liveness: true
-  name: 2087-1A
-  network: ws
-  port: 2087
-  server: game.celvixo.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 7cf44556-c129-4e07-f677-88687929ccf0
-  ws-opts:
-    headers:
-      Host: cp.xelzano.ir
-    path: /
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: 443-1E
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-  server: homestead-walloping.sports-streams.org
-  servername: www.gr-cdn.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf7201b3-b159-4d9d-b519-6078a1c6f2f1
-  xhttp-opts:
-    host: www.gr-cdn.com
-    path: /
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-51.158.206.20 23576
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: "01"
-  server: 51.158.206.20
-  servername: fuck.rkn
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- cipher: aes-256-gcm
-  liveness: true
-  name: 38.114.120.221 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  sub: ''
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  liveness: true
-  name: 141.98.101.181 443
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.181
-  sub: ''
-  type: ss
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
-  liveness: true
-  name: CS-FEX
-  network: tcp
-  port: 8080
-  server: zibanabz.jonsonvip.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 032c605a-7e74-4d2d-b82b-06db09ffca93
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1Z
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  server: data3.inboxlv.app
-  servername: data3.inboxlv.app
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: 443-2D
-  network: tcp
-  port: 443
-  server: ns2.irts.lol
-  servername: ns2.irts.lol
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
   name: VLESS-31.77.13.166 443
   network: tcp
   port: 443
@@ -1730,31 +2106,91 @@ proxies:
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - encryption: none
   fingerprint: chrome
-  flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-85.90.197.220 443
+  name: 443-1X
   network: tcp
   port: 443
-  reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: "94acb54627612d43"
-  server: 85.90.197.220
-  servername: www.cloudflare.com
+  server: fi-4-n2.meepo1.com
+  servername: fi-4-n2.meepo1.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-- alpn:
-  - http/1.1
-  encryption: none
+  uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
+- encryption: none
   fingerprint: chrome
   liveness: true
-  name: 443-2F
+  name: '4545'
+  network: xhttp
+  port: 4545
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: "1d1307693a8f18f9"
+  server: trtn.fusetea.ir
+  servername: www.aparat.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc7d7117-bfcc-447a-a985-90549ba4ddb6
+  xhttp-opts:
+    path: /
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: '1001'
+  network: tcp
+  port: 1001
+  reality-opts:
+    public-key: GEpVmoqOWj_dw7uSlVR58tg_FW4Pr76DCOk0CKxqEV8
+    short-id: "37a608aa7d9e5b0a"
+  server: dd4.extraservices.ir
+  servername: amp-api-edge.apps.apple.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66c3a859-4c07-40e8-90d6-0f51e06d6eb0
+- fingerprint: chrome
+  liveness: true
+  name: '2083'
+  network: tcp
+  port: 2083
+  reality-opts:
+    public-key: llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8
+    short-id: "05de48de0dc9"
+  server: panel.jeprost.ir
+  servername: www.samsung.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4f8558ed-4c89-436a-a6f3-a47dcd5a5790
+- fingerprint: chrome
+  liveness: true
+  name: VLESS-103.143.81.178 443
+  network: ws
+  port: 443
+  server: 103.143.81.178
+  servername: shuma.ccwu.cc
+  skip-cert-verify: true
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+  ws-opts:
+    headers:
+      Host: shuma.ccwu.cc
+    path: /
+- encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: 443-1W
   network: tcp
   port: 443
-  server: po1.meepo1.com
-  servername: po1.meepo1.com
+  server: fi-2.meepo1.com
+  servername: fi-2.meepo1.com
   sub: ''
   tls: true
   type: vless
@@ -1764,263 +2200,35 @@ proxies:
   fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: 443-2A
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-  server: hiccuped-tacos.sports-streams.org
-  servername: my.worldoftanks.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: c22f62b1-403f-412c-8e4f-ab2c166c9c65
-- liveness: true
-  name: VLESS-84.235.244.108 22573
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-    path: /
-- liveness: true
-  name: 8080-1B
-  network: ws
-  port: 8080
-  server: www.gov.se
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-- encryption: none
-  liveness: true
-  name: VLESS-57.129.132.223 80
-  network: ws
-  port: 80
-  server: 57.129.132.223
-  sub: ''
-  type: vless
-  udp: true
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  ws-opts:
-    path: /vless/
-- cipher: aes-128-gcm
-  liveness: true
-  name: 158.173.20.208 443
-  password: shadowsocks
-  port: 443
-  server: 158.173.20.208
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-168.113.143.80 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: "165001f96060b6bd"
-  server: 168.113.143.80
-  servername: charts.larchstatic.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
-- alpn:
-  - h2
-  encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-196.240.125.227 8443
-  network: tcp
-  port: 8443
-  server: 196.240.125.227
-  servername: api-v1-6b10251e.vmagnum.win
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: 443-2C
-  network: tcp
-  port: 443
-  server: ge.meepo1.com
-  servername: ge.meepo1.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
-- alpn:
-  - http/1.1
-  liveness: true
-  name: VLESS-104.16.148.244 443
-  network: ws
-  port: 443
-  server: 104.16.148.244
-  servername: freeceshi6.frii.site
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: ZIBANABZ-1I
-  network: tcp
-  port: 3939
-  reality-opts:
-    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
-    short-id: "d9a2600fdecd7be2"
-  server: zibanabz.jonsonvip.ir
-  servername: ai.android
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2c3692a8-a2ca-4f21-95bf-91758287e4ff
-- cipher: aes-256-gcm
-  liveness: true
-  name: 149.88.107.47 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 9de69a52a650
-  liveness: true
-  name: VLESS-153.56.231.249 443
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: "761e084bfa7e0c78"
-  server: 153.56.231.249
-  servername: b1fca7g.pl11.hopnode.icu
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- encryption: mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ
-  liveness: true
-  name: ZIBANABZ-1E
-  network: tcp
-  port: 8080
-  server: zibanabz.jonsonvip.ir
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1T
-  network: tcp
-  port: 443
-  server: trt5.mobileemdad.top
-  servername: trt5.mobileemdad.top
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 34dfc454-6e27-4a6e-a3a1-a3bf01b8aa36
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-51.158.206.97 23576
+  name: VLESS-51.158.206.86 23576
   network: tcp
   port: 23576
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: "01"
-  server: 51.158.206.97
+  server: 51.158.206.86
   servername: fuck.rkn
   sub: ''
   tls: true
   type: vless
   udp: true
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- fingerprint: chrome
+- encryption: mlkem768x25519plus.native.0rtt.dsDDmDKJKgThF6AAP3iqzrHcEvmEJYUzMjxSjiUjox8
+  fingerprint: chrome
   liveness: true
-  name: '1152'
-  network: xhttp
-  port: 1152
-  reality-opts:
-    public-key: Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE
-    short-id: "ead6bdba606219a2"
-  server: panel.jorvexo.ir
-  servername: in.tradingview.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3701faa4-541d-46d4-90c9-4830f8f17940
-- encryption: none
-  fingerprint: random
-  liveness: true
-  name: VLESS-87.58.205.88 443
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: v_s3GW5_7jvB081tdUeyoDUUTq6fZwqKbVS7CdvLFA0
-    short-id: "72cd47c079c0a3df"
-  server: 87.58.205.88
-  servername: google.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: d49e6f64-2a62-4fc6-8dde-9ab1bdf12c02
-  xhttp-opts:
-    path: /
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: ZIBANABZ-1D
+  name: '5621'
   network: tcp
-  port: 3939
+  port: 5621
   reality-opts:
-    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
-    short-id: "d9a2600fdecd7be2"
-  server: zibanabz.jonsonvip.ir
-  servername: ai.android
+    public-key: f8e7U845RGKpmyytOFJDyX-5lIKGQ_m2hGNyxoOIMho
+    short-id: "4bd6ece62655eaca"
+  server: login.arakphone.ir
+  servername: aparat.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 032c605a-7e74-4d2d-b82b-06db09ffca93
+  uuid: 98e891b1-8e7d-45da-84ed-05ef522e7a0a
 - encryption: none
   fingerprint: chrome
   flow: xtls-rprx-vision
@@ -2038,300 +2246,123 @@ proxies:
   type: vless
   udp: true
   uuid: 7024c3e5-caae-4743-9a77-727fe558db29
-- encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
+- cipher: aes-256-gcm
   liveness: true
-  name: 443-1D
-  network: tcp
+  name: 51.79.85.185 8118
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  sub: ''
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  fingerprint: firefox
+  liveness: true
+  name: 443-1Z
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: "070a23aed243"
-  server: trn19.mobileemdad.top
-  servername: delivery.mp.microsoft.com
+  server: velaroorts.ir
+  servername: velaroorts.ir
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 72ab7729-bf33-4e2a-9f6d-61130d0c3ee3
+  uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
+  xhttp-opts:
+    host: velaroorts.ir
+    path: /DE-frank
 - encryption: none
   fingerprint: chrome
   flow: xtls-rprx-vision
   liveness: true
-  name: VLESS-93.126.27.64 443
+  name: VLESS-51.158.206.34 23576
   network: tcp
-  port: 443
+  port: 23576
   reality-opts:
-    public-key: t1-e62MDaltsg1KdH11lcYdTFqQm0Q9n6i6pZqrpm3s
-    short-id: "0f62b6cb"
-  server: 93.126.27.64
-  servername: www.samsung.com
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: "01"
+  server: 51.158.206.34
+  servername: fuck.rkn
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 527f6910-3c0e-42e2-906a-d6a56af5e646
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - alpn:
-  - h2
   - http/1.1
   encryption: none
   fingerprint: chrome
-  flow: xtls-rprx-vision
   liveness: true
-  name: 443-2B
+  name: 443-1U
   network: tcp
   port: 443
-  server: sw6.yndx-game.com
-  servername: sw6.yndx-game.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb83b44c-ad8c-4658-9923-313e59bb4d5e
-- alpn:
-  - h2
-  - http/1.1
-  encryption: none
-  fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-143.246.199.64 443
-  network: tcp
-  port: 443
-  server: 143.246.199.64
-  servername: sw6.yndx-game.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb83b44c-ad8c-4658-9923-313e59bb4d5e
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: 443-2H
-  network: tcp
-  port: 443
-  server: fi-4-n2.meepo1.com
-  servername: fi-4-n2.meepo1.com
+  server: gr-5.meepo1.com
+  servername: gr-5.meepo1.com
   sub: ''
   tls: true
   type: vless
   udp: true
   uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
-- liveness: true
-  name: VLESS-95.128.71.79 14430
-  network: ws
-  port: 14430
-  server: 95.128.71.79
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  ws-opts:
-    headers:
-      Host: 95.128.71.79
-    path: /vless
 - encryption: none
   fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-47.80.19.173 2053
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms
-    short-id: "3c4041d3"
-  server: 47.80.19.173
-  servername: gateway.icloud.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-- fingerprint: random
-  liveness: true
-  name: VLESS-144.34.171.49 443
-  network: ws
-  port: 443
-  server: 144.34.171.49
-  servername: vpn.pokertool.site
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
-  ws-opts:
-    headers:
-      Host: vpn.pokertool.site
-    path: /ws-70a22f9c78d4cfa9
-- fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: VLESS-5.34.177.164 443
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
-    short-id: "b2efed6d157e7bb0"
-  server: 5.34.177.164
-  servername: gateway.icloud.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: '220'
-  network: ws
-  port: 220
-  server: m8b13scks1.sodogodping.ir
-  servername: Tunde5.pasarguardspeed.ir
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7487f680-fa90-4915-b42a-643334e16968
-  ws-opts:
-    headers:
-      Host: Tunde5.pasarguardspeed.ir
-    path: /
-- cipher: chacha20-ietf-poly1305
-  liveness: true
-  name: 82.38.31.179 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.179
-  sub: ''
-  type: ss
-  udp: true
-- encryption: none
-  fingerprint: chrome
-  liveness: true
-  name: VLESS-81.90.17.116 777
-  network: grpc
-  port: 777
-  reality-opts:
-    public-key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
-    short-id: "8a0cce76"
-  server: 81.90.17.116
-  servername: it.nvidia.com
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
-- liveness: true
-  name: 208.69.78.158 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.158
-  sub: ''
-  type: trojan
-  udp: true
-- liveness: true
-  name: VLESS-8.6.112.86 8080
-  network: ws
-  port: 8080
-  server: 8.6.112.86
-  sub: ''
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-    path: /
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
-  liveness: true
-  name: 443-1H
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw
-    short-id: "b1c9c3d3cc3b662b"
-  server: rial-ge5.torshikhoone.ir
-  servername: tgju.org
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6af58713-a88c-4cfc-83e3-dfc66849b6cf
-- encryption: none
-  fingerprint: firefox
-  liveness: true
-  name: VLESS-37.16.74.45 8443
-  network: xhttp
-  port: 8443
-  reality-opts:
-    public-key: dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E
-    short-id: "1940e849"
-  server: 37.16.74.45
-  servername: www.marktplaats.nl
-  sub: ''
-  tls: true
-  type: vless
-  udp: true
-  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
-  xhttp-opts:
-    host: www.marktplaats.nl
-    path: /api/v6/media/22154fc8/
-- encryption: none
-  fingerprint: chrome
-  flow: xtls-rprx-vision
   liveness: true
   name: 443-1J
-  network: tcp
+  network: xhttp
   port: 443
   reality-opts:
-    public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
-  server: xray2-direct-mci1-fs-ce.freesocks.work
-  servername: dl.google.com
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  server: homestead-walloping.sports-streams.org
+  servername: samoanews.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: e3a0ba9c-65a9-48eb-bc57-0a39f5e7494a
-- cipher: aes-256-gcm
+  uuid: 67f172ad-4f6d-4319-8a75-f0b5cdf17588
+  xhttp-opts:
+    host: samoanews.com
+    path: /
+- encryption: none
+  fingerprint: chrome
   liveness: true
-  name: 15.204.247.124 2375
-  password: faBAoD54k87UJG7
-  port: 2375
-  server: 15.204.247.124
-  sub: ''
-  type: ss
-  udp: true
-- fingerprint: firefox
-  flow: xtls-rprx-vision
-  liveness: true
-  name: '64361'
+  name: VLESS-85.8.231.31 8880
   network: tcp
-  port: 64361
+  port: 8880
   reality-opts:
-    public-key: BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM
-    short-id: "3e5cba1bd6eb6221"
-  server: grw2.sublinkplas.ir
-  servername: play.google.com
-  skip-cert-verify: true
+    public-key: EP_OYRIrGF5GgSOFLwTaXV05WT5mZVDRMxaDSghTii4
+    short-id: "a6179c"
+  server: 85.8.231.31
+  servername: aparat.com
   sub: ''
   tls: true
   type: vless
   udp: true
-  uuid: 848b0a4c-7e15-4a35-83e9-66f9476add79
+  uuid: df53fad6-b51c-4f50-854c-62dcab629328
+- alpn:
+  - http/1.1
+  encryption: none
+  fingerprint: chrome
+  liveness: true
+  name: 443-1V
+  network: tcp
+  port: 443
+  server: po1.meepo1.com
+  servername: po1.meepo1.com
+  sub: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: b82773ac-28c1-4b54-8de1-032233e1aa33
 - encryption: none
   liveness: true
-  name: 2087-1C
+  name: 2087-1G
   network: ws
   port: 2087
   server: game.celvixo.ir
   sub: ''
   type: vless
   udp: true
-  uuid: 443c067c-3548-49bc-3a6e-85a524923553
+  uuid: 15f0ced0-80b4-4107-b78e-176ea5915fb9
   ws-opts:
     headers:
       Host: cp.xelzano.ir
@@ -2340,331 +2371,333 @@ proxy-groups:
 - interval: 300
   name: automatic
   proxies:
-  - VLESS-37.16.74.45 8443
-  - 2087-1D
-  - 443-1V
-  - VLESS-196.240.125.227 8443
-  - 208.69.78.158 443
-  - '220'
-  - '34543'
-  - VLESS-85.90.197.220 443
-  - 185.164.175.81 19999
-  - VLESS-5.34.177.164 443
-  - ZIBANABZ-1H
-  - 443-2G
-  - '2015'
-  - 443-1E
-  - VLESS-51.158.206.20 23576
-  - '4040'
-  - 443-1A
-  - 443-1G
-  - 443-1F
-  - VLESS-45.15.179.54 443
-  - 443-2A
-  - 2087-1G
-  - 443-1X
-  - VLESS-48.102.216.95 8444
-  - VLESS-177.3.221.248 443
-  - ZIBANABZ-1E
-  - 443-1T
-  - VLESS-138.199.55.246 52014
-  - 443-1C
-  - 443-2H
-  - VLESS-8.6.112.86 8080
-  - 2087-1F
-  - VLESS-51.158.206.97 23576
-  - VLESS-93.126.27.64 443
-  - '64361'
-  - 23.150.152.38 19999
-  - '31206'
-  - CS-FEX
-  - 443-2F
   - 443-1W
-  - ZIBANABZ-1B
-  - 443-1N
-  - 80-1B
-  - '5856'
-  - 82.38.31.179 8080
-  - VLESS-136.148.77.240 443
-  - VLESS-81.90.17.116 777
-  - ZIBANABZ-1D
-  - 141.98.101.178 443
-  - 8.211.50.195 443
-  - VLESS-51.158.206.93 23576
-  - VLESS-176.126.122.121 443
-  - VLESS-18.175.26.247 22224
-  - VLESS-111.235.151.23 1820
-  - VLESS-85.133.200.131 12155
-  - VLESS-94.228.169.99 443
-  - '2762'
-  - 82.38.31.210 8080
-  - 8080-1C
-  - 149.88.107.47 19999
-  - 213.176.92.148 40647
-  - 141.98.101.181 443
-  - VLESS-144.31.179.240 2053
-  - VLESS-185.71.216.177 2092
-  - VLESS-51.158.206.26 23576
-  - VLESS-78.159.240.11 445
-  - VLESS-89.167.80.209 443
-  - VLESS-31.77.13.166 443
-  - VLESS-23.227.38.76 443
-  - 443-1S
-  - VLESS-83.143.112.79 443
-  - 443-1B
-  - '31211'
-  - VLESS-31.130.131.133 777
-  - VLESS-89.124.94.227 443
-  - VLESS-144.31.171.20 443
-  - VLESS-31.77.114.114 443
-  - '1152'
-  - VLESS-163.172.213.174 80
-  - '759'
-  - 443-2E
-  - 38.114.120.221 19999
-  - 82.38.31.201 8080
-  - VLESS-201.58.178.236 443
-  - VLESS-192.71.82.2 443
-  - ZIBANABZ-1G
-  - '3939'
-  - '35500'
-  - VLESS-141.193.213.21 2083
-  - VLESS-191.217.243.77 8443
-  - 158.173.20.208 443
-  - 80-1A
-  - 443-1M
-  - 443-1Q
-  - 2087-1A
-  - 443-1P
-  - VLESS-82.118.22.161 443
-  - 443-1U
-  - 82.38.31.187 8080
-  - 82.38.31.220 8080
-  - 443-2C
-  - 2087-1E
-  - ZIBANABZ-1I
-  - 443-1O
-  - VLESS-136.234.20.131 443
-  - ZIBANABZ-1A
-  - VLESS-95.128.71.79 14430
-  - 216.152.147.152 443
-  - VLESS-62.93.166.168 52014
-  - 443-1D
-  - VLESS-169.40.42.163 443
-  - VLESS-31.77.13.2 443
-  - VLESS-135.126.21.141 47443
-  - 443-1H
-  - VLESS-185.71.216.95 2093
-  - 443-2B
-  - VLESS-46.243.234.75 41443
-  - '1014'
-  - VLESS-143.246.199.64 443
-  - 443-2D
-  - 443-1Z
-  - ZIBANABZ-1C
-  - VLESS-144.34.171.49 443
-  - 2087-1C
-  - 443-1I
-  - VLESS-35.177.140.170 22223
-  - VLESS-62.210.91.10 23576
-  - VLESS-104.16.148.244 443
-  - '8443'
-  - VLESS-5.178.109.174 14430
-  - ZIBANABZ-1F
-  - 158.173.24.73 443
-  - VLESS-57.129.132.223 80
   - 2087-1B
-  - VLESS-84.235.244.108 22573
-  - 94.156.250.148 7001
-  - 443-1Y
-  - 443-1R
-  - 443-1K
-  - VLESS-192.255.149.219 443
-  - 443-1L
-  - VLESS-46.62.152.237 8009
-  - VLESS-93.183.127.54 2087
-  - 443-1J
+  - ZIBANABZ-1G
+  - 443-1E
+  - 80-1B
+  - VLESS-103.143.81.178 443
+  - VLESS-47.251.25.74 443
+  - ZIBANABZ-1B
+  - VLESS-77.83.246.186 8443
+  - VLESS-51.158.206.20 23576
+  - 47.131.229.91 8443
+  - VLESS-72.57.78.170 443
+  - VLESS-62.93.166.168 52014
+  - ZIBANABZ-1D
+  - VLESS-196.196.149.18 443
+  - VLESS-38.180.206.44 48982
+  - 443-1M
+  - SH-NEW
+  - ZIBANABZ-1K
+  - VLESS-153.52.143.252 443
+  - 443-1Q
+  - 51.222.141.125 445
+  - VLESS-193.202.113.122 443
+  - VLESS-45.131.184.173 8443
+  - VLESS-196.198.111.173 8443
+  - VLESS-8.6.112.86 8080
+  - 8443-1A
+  - 190.93.246.83 443
+  - 2087-1F
+  - CS-NJW
+  - VLESS-51.158.206.86 23576
+  - 51.79.85.185 8118
+  - '12190'
+  - 443-1G
+  - ZIBANABZ-1A
+  - VLESS-79.182.39.180 443
   - 8080-1B
-  - VLESS-199.232.78.143 443
-  - VLESS-156.226.168.221 35193
-  - VLESS-168.113.143.80 443
-  - VLESS-104.16.72.41 443
-  - 173.244.56.9 443
-  - VLESS-47.80.19.173 2053
-  - VLESS-51.158.206.34 23576
-  - '1370'
-  - 8080-1A
-  - 15.204.247.124 2375
-  - VLESS-87.58.205.88 443
-  - VLESS-45.88.176.232 24476
-  - '27418'
+  - '5621'
+  - '31205'
+  - VLESS-194.15.36.61 443
+  - '4545'
+  - VLESS-87.242.95.254 8009
+  - VLESS-62.210.91.10 23576
+  - '220'
+  - 443-1H
+  - 216.105.168.18 443
   - VLESS-150.251.113.34 443
-  - VLESS-153.56.231.249 443
+  - VLESS-50.7.122.245 443
+  - 443-1T
+  - VLESS-147.45.175.81 443
+  - '2083'
+  - VLESS-45.152.64.77 20087
+  - 443-1D
+  - 443-1L
+  - VLESS-51.158.206.34 23576
+  - ZIBANABZ-1C
+  - 66.163.127.225 443
+  - 51.79.49.116 8882
+  - 443-1Y
+  - VLESS-104.18.153.10 443
+  - 8.220.83.236 443
+  - 443-1C
+  - 2087-1E
+  - VLESS-48.102.216.95 8444
+  - VLESS-45.151.183.22 443
+  - 2087-1G
+  - ZIBANABZ-1I
+  - 15.235.164.133 19999
+  - 198.98.53.130 443
+  - VLESS-62.238.73.72 2087
+  - 151.101.56.101 443
+  - VLESS-130.78.30.61 443
+  - ZIBANABZ-1J
+  - VLESS-31.77.59.129 8443
+  - ZIBANABZ-1L
+  - ZIBANABZ-1E
+  - VLESS-168.113.143.80 443
+  - '1920'
+  - VLESS-188.132.174.62 443
+  - VLESS-165.231.157.178 8443
+  - 443-1X
+  - ZIBANABZ-1F
+  - VLESS-31.77.13.2 443
+  - 57.129.113.16 8388
+  - 443-1I
+  - VLESS-210.0.244.192 443-1A
+  - VLESS-165.231.157.164 8443
+  - VLESS-85.133.200.131 12155
+  - VLESS-5.34.177.164 443
+  - VLESS-193.168.200.67 443
+  - VLESS-108.129.146.222 443
+  - 443-1B
+  - VLESS-52.47.206.153 22223
+  - '35591'
+  - 8443-1B
+  - VLESS-45.90.99.86 443
+  - VLESS-108.158.198.2 443
+  - '5856'
+  - VLESS-38.207.178.28 20086
+  - 2087-1D
+  - VLESS-50.7.210.70 443
+  - VLESS-94.228.169.99 443
+  - VLESS-83.143.112.79 443
+  - 443-1U
+  - VLESS-147.93.171.8 8443
+  - 80-1A
+  - VLESS-196.198.111.166 8443
+  - 443-1O
+  - 51.222.12.127 445
+  - VLESS-187.52.45.236 443
+  - 443-1R
+  - 185.213.23.63 990
+  - 8080-1A
+  - 151.241.19.29 19999
+  - VLESS-82.202.177.182 443
+  - '3939'
+  - VLESS-85.8.231.31 8880
+  - 194.87.69.12 18443
+  - VLESS-210.0.244.192 443-1B
+  - 2087-1C
+  - 443-1K
+  - 216.152.147.74 443
+  - VLESS-45.15.179.54 443
+  - 443-1S
+  - VLESS-138.199.55.246 52014
+  - 443-1F
+  - VLESS-50.7.221.229 443
+  - 15.204.233.41 8882
+  - VLESS-196.240.125.227 8443
+  - 443-1P
+  - VLESS-185.189.195.19 443
+  - 443-1Z
+  - 443-1J
+  - VLESS-95.128.71.79 14430
+  - VLESS-150.95.109.109 2086
+  - ZIBANABZ-1H
+  - VLESS-77.83.247.149 443
+  - VLESS-150.251.143.253 443
+  - 82.38.31.219 8080
+  - VLESS-83.243.86.215 8443
+  - 443-1V
+  - '1370'
+  - 443-1A
+  - 8.211.56.98 443
+  - '1001'
+  - VLESS-45.88.176.232 24476
+  - 2087-1A
+  - VLESS-31.77.9.90 443
+  - VLESS-103.119.15.175 443
+  - VLESS-172.66.137.208 2053
+  - VLESS-198.247.127.131 443
+  - 443-1N
+  - VLESS-144.31.179.240 2053
+  - VLESS-136.234.20.131 443
+  - VLESS-196.240.125.14 8443
+  - VLESS-31.77.13.166 443
+  - '31203'
+  - '32453'
+  - 82.38.31.157 8080
+  - VLESS-5.23.53.44 443
+  - '35100'
   type: url-test
   url: https://www.google.com/favicon.ico
 - name: 🌐 Proxy
   proxies:
   - automatic
-  - VLESS-37.16.74.45 8443
-  - 2087-1D
-  - 443-1V
-  - VLESS-196.240.125.227 8443
-  - 208.69.78.158 443
-  - '220'
-  - '34543'
-  - VLESS-85.90.197.220 443
-  - 185.164.175.81 19999
-  - VLESS-5.34.177.164 443
-  - ZIBANABZ-1H
-  - 443-2G
-  - '2015'
-  - 443-1E
-  - VLESS-51.158.206.20 23576
-  - '4040'
-  - 443-1A
-  - 443-1G
-  - 443-1F
-  - VLESS-45.15.179.54 443
-  - 443-2A
-  - 2087-1G
-  - 443-1X
-  - VLESS-48.102.216.95 8444
-  - VLESS-177.3.221.248 443
-  - ZIBANABZ-1E
-  - 443-1T
-  - VLESS-138.199.55.246 52014
-  - 443-1C
-  - 443-2H
-  - VLESS-8.6.112.86 8080
-  - 2087-1F
-  - VLESS-51.158.206.97 23576
-  - VLESS-93.126.27.64 443
-  - '64361'
-  - 23.150.152.38 19999
-  - '31206'
-  - CS-FEX
-  - 443-2F
   - 443-1W
-  - ZIBANABZ-1B
-  - 443-1N
-  - 80-1B
-  - '5856'
-  - 82.38.31.179 8080
-  - VLESS-136.148.77.240 443
-  - VLESS-81.90.17.116 777
-  - ZIBANABZ-1D
-  - 141.98.101.178 443
-  - 8.211.50.195 443
-  - VLESS-51.158.206.93 23576
-  - VLESS-176.126.122.121 443
-  - VLESS-18.175.26.247 22224
-  - VLESS-111.235.151.23 1820
-  - VLESS-85.133.200.131 12155
-  - VLESS-94.228.169.99 443
-  - '2762'
-  - 82.38.31.210 8080
-  - 8080-1C
-  - 149.88.107.47 19999
-  - 213.176.92.148 40647
-  - 141.98.101.181 443
-  - VLESS-144.31.179.240 2053
-  - VLESS-185.71.216.177 2092
-  - VLESS-51.158.206.26 23576
-  - VLESS-78.159.240.11 445
-  - VLESS-89.167.80.209 443
-  - VLESS-31.77.13.166 443
-  - VLESS-23.227.38.76 443
-  - 443-1S
-  - VLESS-83.143.112.79 443
-  - 443-1B
-  - '31211'
-  - VLESS-31.130.131.133 777
-  - VLESS-89.124.94.227 443
-  - VLESS-144.31.171.20 443
-  - VLESS-31.77.114.114 443
-  - '1152'
-  - VLESS-163.172.213.174 80
-  - '759'
-  - 443-2E
-  - 38.114.120.221 19999
-  - 82.38.31.201 8080
-  - VLESS-201.58.178.236 443
-  - VLESS-192.71.82.2 443
-  - ZIBANABZ-1G
-  - '3939'
-  - '35500'
-  - VLESS-141.193.213.21 2083
-  - VLESS-191.217.243.77 8443
-  - 158.173.20.208 443
-  - 80-1A
-  - 443-1M
-  - 443-1Q
-  - 2087-1A
-  - 443-1P
-  - VLESS-82.118.22.161 443
-  - 443-1U
-  - 82.38.31.187 8080
-  - 82.38.31.220 8080
-  - 443-2C
-  - 2087-1E
-  - ZIBANABZ-1I
-  - 443-1O
-  - VLESS-136.234.20.131 443
-  - ZIBANABZ-1A
-  - VLESS-95.128.71.79 14430
-  - 216.152.147.152 443
-  - VLESS-62.93.166.168 52014
-  - 443-1D
-  - VLESS-169.40.42.163 443
-  - VLESS-31.77.13.2 443
-  - VLESS-135.126.21.141 47443
-  - 443-1H
-  - VLESS-185.71.216.95 2093
-  - 443-2B
-  - VLESS-46.243.234.75 41443
-  - '1014'
-  - VLESS-143.246.199.64 443
-  - 443-2D
-  - 443-1Z
-  - ZIBANABZ-1C
-  - VLESS-144.34.171.49 443
-  - 2087-1C
-  - 443-1I
-  - VLESS-35.177.140.170 22223
-  - VLESS-62.210.91.10 23576
-  - VLESS-104.16.148.244 443
-  - '8443'
-  - VLESS-5.178.109.174 14430
-  - ZIBANABZ-1F
-  - 158.173.24.73 443
-  - VLESS-57.129.132.223 80
   - 2087-1B
-  - VLESS-84.235.244.108 22573
-  - 94.156.250.148 7001
-  - 443-1Y
-  - 443-1R
-  - 443-1K
-  - VLESS-192.255.149.219 443
-  - 443-1L
-  - VLESS-46.62.152.237 8009
-  - VLESS-93.183.127.54 2087
-  - 443-1J
+  - ZIBANABZ-1G
+  - 443-1E
+  - 80-1B
+  - VLESS-103.143.81.178 443
+  - VLESS-47.251.25.74 443
+  - ZIBANABZ-1B
+  - VLESS-77.83.246.186 8443
+  - VLESS-51.158.206.20 23576
+  - 47.131.229.91 8443
+  - VLESS-72.57.78.170 443
+  - VLESS-62.93.166.168 52014
+  - ZIBANABZ-1D
+  - VLESS-196.196.149.18 443
+  - VLESS-38.180.206.44 48982
+  - 443-1M
+  - SH-NEW
+  - ZIBANABZ-1K
+  - VLESS-153.52.143.252 443
+  - 443-1Q
+  - 51.222.141.125 445
+  - VLESS-193.202.113.122 443
+  - VLESS-45.131.184.173 8443
+  - VLESS-196.198.111.173 8443
+  - VLESS-8.6.112.86 8080
+  - 8443-1A
+  - 190.93.246.83 443
+  - 2087-1F
+  - CS-NJW
+  - VLESS-51.158.206.86 23576
+  - 51.79.85.185 8118
+  - '12190'
+  - 443-1G
+  - ZIBANABZ-1A
+  - VLESS-79.182.39.180 443
   - 8080-1B
-  - VLESS-199.232.78.143 443
-  - VLESS-156.226.168.221 35193
-  - VLESS-168.113.143.80 443
-  - VLESS-104.16.72.41 443
-  - 173.244.56.9 443
-  - VLESS-47.80.19.173 2053
-  - VLESS-51.158.206.34 23576
-  - '1370'
-  - 8080-1A
-  - 15.204.247.124 2375
-  - VLESS-87.58.205.88 443
-  - VLESS-45.88.176.232 24476
-  - '27418'
+  - '5621'
+  - '31205'
+  - VLESS-194.15.36.61 443
+  - '4545'
+  - VLESS-87.242.95.254 8009
+  - VLESS-62.210.91.10 23576
+  - '220'
+  - 443-1H
+  - 216.105.168.18 443
   - VLESS-150.251.113.34 443
-  - VLESS-153.56.231.249 443
+  - VLESS-50.7.122.245 443
+  - 443-1T
+  - VLESS-147.45.175.81 443
+  - '2083'
+  - VLESS-45.152.64.77 20087
+  - 443-1D
+  - 443-1L
+  - VLESS-51.158.206.34 23576
+  - ZIBANABZ-1C
+  - 66.163.127.225 443
+  - 51.79.49.116 8882
+  - 443-1Y
+  - VLESS-104.18.153.10 443
+  - 8.220.83.236 443
+  - 443-1C
+  - 2087-1E
+  - VLESS-48.102.216.95 8444
+  - VLESS-45.151.183.22 443
+  - 2087-1G
+  - ZIBANABZ-1I
+  - 15.235.164.133 19999
+  - 198.98.53.130 443
+  - VLESS-62.238.73.72 2087
+  - 151.101.56.101 443
+  - VLESS-130.78.30.61 443
+  - ZIBANABZ-1J
+  - VLESS-31.77.59.129 8443
+  - ZIBANABZ-1L
+  - ZIBANABZ-1E
+  - VLESS-168.113.143.80 443
+  - '1920'
+  - VLESS-188.132.174.62 443
+  - VLESS-165.231.157.178 8443
+  - 443-1X
+  - ZIBANABZ-1F
+  - VLESS-31.77.13.2 443
+  - 57.129.113.16 8388
+  - 443-1I
+  - VLESS-210.0.244.192 443-1A
+  - VLESS-165.231.157.164 8443
+  - VLESS-85.133.200.131 12155
+  - VLESS-5.34.177.164 443
+  - VLESS-193.168.200.67 443
+  - VLESS-108.129.146.222 443
+  - 443-1B
+  - VLESS-52.47.206.153 22223
+  - '35591'
+  - 8443-1B
+  - VLESS-45.90.99.86 443
+  - VLESS-108.158.198.2 443
+  - '5856'
+  - VLESS-38.207.178.28 20086
+  - 2087-1D
+  - VLESS-50.7.210.70 443
+  - VLESS-94.228.169.99 443
+  - VLESS-83.143.112.79 443
+  - 443-1U
+  - VLESS-147.93.171.8 8443
+  - 80-1A
+  - VLESS-196.198.111.166 8443
+  - 443-1O
+  - 51.222.12.127 445
+  - VLESS-187.52.45.236 443
+  - 443-1R
+  - 185.213.23.63 990
+  - 8080-1A
+  - 151.241.19.29 19999
+  - VLESS-82.202.177.182 443
+  - '3939'
+  - VLESS-85.8.231.31 8880
+  - 194.87.69.12 18443
+  - VLESS-210.0.244.192 443-1B
+  - 2087-1C
+  - 443-1K
+  - 216.152.147.74 443
+  - VLESS-45.15.179.54 443
+  - 443-1S
+  - VLESS-138.199.55.246 52014
+  - 443-1F
+  - VLESS-50.7.221.229 443
+  - 15.204.233.41 8882
+  - VLESS-196.240.125.227 8443
+  - 443-1P
+  - VLESS-185.189.195.19 443
+  - 443-1Z
+  - 443-1J
+  - VLESS-95.128.71.79 14430
+  - VLESS-150.95.109.109 2086
+  - ZIBANABZ-1H
+  - VLESS-77.83.247.149 443
+  - VLESS-150.251.143.253 443
+  - 82.38.31.219 8080
+  - VLESS-83.243.86.215 8443
+  - 443-1V
+  - '1370'
+  - 443-1A
+  - 8.211.56.98 443
+  - '1001'
+  - VLESS-45.88.176.232 24476
+  - 2087-1A
+  - VLESS-31.77.9.90 443
+  - VLESS-103.119.15.175 443
+  - VLESS-172.66.137.208 2053
+  - VLESS-198.247.127.131 443
+  - 443-1N
+  - VLESS-144.31.179.240 2053
+  - VLESS-136.234.20.131 443
+  - VLESS-196.240.125.14 8443
+  - VLESS-31.77.13.166 443
+  - '31203'
+  - '32453'
+  - 82.38.31.157 8080
+  - VLESS-5.23.53.44 443
+  - '35100'
   type: select
 rules:
 - MATCH,🌐 Proxy
