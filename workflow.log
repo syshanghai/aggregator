@@ -1311,3 +1311,20 @@ urllib.error.HTTPError: HTTP Error 409: Conflict
 2026-12-18 17:01:07 push.py [line:83] INFO: [PushSuccess] push subscribes information to gist successed, group=[free::singbox]
 2026-12-18 17:01:08 push.py [line:83] INFO: [PushSuccess] push subscribes information to gist successed, group=[free::v2ray]
 2026-12-18 17:01:08 process.py [line:309] INFO: group [free] process finished, count: 35, cost: 20.00s
+2026-12-18 21:24:06 utils.py [line:624] INFO: [Concurrent] multi-threaded execute [_telegram_pages] finished, count: 2, cost: 0.86s
+2026-12-18 21:24:07 utils.py [line:624] INFO: [Concurrent] multi-threaded execute [_crawl_telegram_page] finished, count: 6, cost: 1.12s
+2026-12-18 21:24:07 telegram.py [line:45] INFO: [TelegramCrawl] finished crawl from Telegram, found 0 subscriptions, cost: 1.98s
+2026-12-18 21:24:07 engine.py [line:276] INFO: [CrawlInfo] crawl finished, found 1 sites
+2026-12-18 21:24:07 process.py [line:198] INFO: start fetch all subscriptions, count: [1]
+2026-12-18 21:24:07 workflow.py [line:61] INFO: start fetch proxy: name=[crawled-nodes]	id=[-1]	domain=[]
+2026-12-18 21:24:07 airport.py [line:841] INFO: subconverter completed, artifact: [crawled-nodes-S2l-uri]	success=[True]
+2026-12-18 21:24:07 workflow.py [line:95] INFO: finished fetch proxy: name=[crawled-nodes]	id=[-1]	domain=[]	count=[124]
+2026-12-18 21:24:07 utils.py [line:580] INFO: [Concurrent] multi-process concurrent execute [executewrapper] finished, count: 1, cost: 0.22s
+2026-12-18 21:24:07 pipeline.py [line:173] INFO: startup clash now, workspace: /home/runner/work/aggregator/aggregator/clash, config: config.yaml
+2026-12-18 21:24:07 pipeline.py [line:175] INFO: clash start success, begin check proxies, group: free	count: 109
+2026-12-18 21:24:18 utils.py [line:624] INFO: [Concurrent] multi-threaded execute [check] finished, count: 109, cost: 5.86s
+2026-12-18 21:24:18 pipeline.py [line:188] INFO: proxies check finished, total: 109, alive: 27, dead: 82
+2026-12-18 21:24:19 push.py [line:83] INFO: [PushSuccess] push subscribes information to gist successed, group=[free::clash]
+2026-12-18 21:24:20 push.py [line:83] INFO: [PushSuccess] push subscribes information to gist successed, group=[free::singbox]
+2026-12-18 21:24:21 push.py [line:83] INFO: [PushSuccess] push subscribes information to gist successed, group=[free::v2ray]
+2026-12-18 21:24:21 process.py [line:309] INFO: group [free] process finished, count: 27, cost: 13.97s
